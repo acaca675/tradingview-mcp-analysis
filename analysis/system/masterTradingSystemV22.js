@@ -4,8 +4,9 @@ import { analyzeMarketStructure } from "../engines/marketStructure.js";
 import { analyzeMomentum } from "../engines/momentumEngine.js";
 import { analyzeVolume } from "../engines/volumeEngine.js";
 import { calculateConfidence } from "../engines/confidenceEngine.js";
+import { calculateATRRisk } from "../engines/atrRiskEngine.js";
 
-const FILES = [
+const SYMBOLS = [
     "BTCUSD",
     "ETHUSD",
     "ADAUSD"
@@ -13,20 +14,18 @@ const FILES = [
 
 function loadBars(symbol) {
 
-    const raw =
-        JSON.parse(
-            fs.readFileSync(
-                `./data/${symbol}.json`,
-                "utf8"
-            )
-        );
+    const raw = JSON.parse(
+        fs.readFileSync(
+            `./data/${symbol}.json`,
+            "utf8"
+        )
+    );
 
     return raw.bars ?? [];
 }
 
 function buildConfidence(
     structure,
-    momentum,
     volume
 ) {
 
@@ -52,23 +51,23 @@ function buildConfidence(
 }
 
 function buildDecision(
-    structure,
+    trend,
     confidence
 ) {
 
     if (
-        structure.trend === "BULLISH"
+        trend === "BULLISH"
         &&
-        confidence.confidence >= 70
+        confidence >= 70
     ) {
 
         return "BUY";
     }
 
     if (
-        structure.trend === "BEARISH"
+        trend === "BEARISH"
         &&
-        confidence.confidence >= 70
+        confidence >= 70
     ) {
 
         return "SELL";
@@ -77,12 +76,86 @@ function buildDecision(
     return "WAIT";
 }
 
+function buildTradeLevels(
+    price,
+    atr,
+    decision
+) {
+
+    if (
+        decision === "WAIT"
+    ) {
+
+        return {
+
+            stopLoss: 0,
+            takeProfit: 0
+        };
+    }
+
+    if (
+        decision === "BUY"
+    ) {
+
+        return {
+
+            stopLoss:
+                Number(
+                    (
+                        price -
+                        atr * 1.5
+                    ).toFixed(2)
+                ),
+
+            takeProfit:
+                Number(
+                    (
+                        price +
+                        atr * 3
+                    ).toFixed(2)
+                )
+        };
+    }
+
+    return {
+
+        stopLoss:
+            Number(
+                (
+                    price +
+                    atr * 1.5
+                ).toFixed(2)
+            ),
+
+        takeProfit:
+            Number(
+                (
+                    price -
+                    atr * 3
+                ).toFixed(2)
+            )
+    };
+}
+
 function analyzeSymbol(
     symbol
 ) {
 
     const bars =
         loadBars(symbol);
+
+    if (
+        bars.length === 0
+    ) {
+
+        return {
+
+            symbol,
+
+            error:
+                "NO_DATA"
+        };
+    }
 
     const structure =
         analyzeMarketStructure(
@@ -99,23 +172,46 @@ function analyzeSymbol(
             bars
         );
 
-    const confidence =
+    const confidenceResult =
         buildConfidence(
             structure,
-            momentum,
             volume
         );
 
+    const confidence =
+        confidenceResult.confidence;
+
     const decision =
         buildDecision(
-            structure,
+            structure.trend,
             confidence
         );
 
+    const atrRisk =
+        calculateATRRisk(
+            bars
+        );
+
+    const atr =
+        Number(
+            (
+                atrRisk.atr ?? 0
+            ).toFixed(2)
+        );
+
     const price =
-        bars[
-            bars.length - 1
-        ]?.close ?? 0;
+        Number(
+            bars[
+                bars.length - 1
+            ].close
+        );
+
+    const levels =
+        buildTradeLevels(
+            price,
+            atr,
+            decision
+        );
 
     return {
 
@@ -126,17 +222,27 @@ function analyzeSymbol(
         trend:
             structure.trend,
 
+        structure:
+            structure.structure,
+
         momentum:
             momentum.state,
 
         volume:
             volume.state,
 
-        confidence:
-            confidence.confidence,
+        confidence,
 
         grade:
-            confidence.grade,
+            confidenceResult.grade,
+
+        atr,
+
+        stopLoss:
+            levels.stopLoss,
+
+        takeProfit:
+            levels.takeProfit,
 
         decision
     };
@@ -148,16 +254,19 @@ export function runV22() {
     console.log(
         "===================================="
     );
+
     console.log(
-        "MASTER TRADING SYSTEM V22"
+        "MASTER TRADING SYSTEM V22 + ATR"
     );
+
     console.log(
         "===================================="
     );
+
     console.log("");
 
     const results =
-        FILES.map(
+        SYMBOLS.map(
             analyzeSymbol
         );
 
