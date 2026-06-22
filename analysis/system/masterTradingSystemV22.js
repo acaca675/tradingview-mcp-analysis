@@ -6,6 +6,10 @@ import { analyzeVolume } from "../engines/volumeEngine.js";
 import { calculateConfidence } from "../engines/confidenceEngine.js";
 import { calculateATRRisk } from "../engines/atrRiskEngine.js";
 
+import { runPaperTradingFramework } from "../paper/paperTradingFramework.js";
+import { updatePaperPositions } from "../paper/paperPositionTracker.js";
+import { calculatePaperPerformance } from "../paper/paperPerformanceTracker.js";
+
 const SYMBOLS = [
     "BTCUSD",
     "ETHUSD",
@@ -269,10 +273,75 @@ export function runV22() {
         SYMBOLS.map(
             analyzeSymbol
         );
+const trades = results
+    .filter(
+        x => x.decision === "BUY"
+    )
+    .map(
+        x => ({
+            symbol: x.symbol,
+            direction: x.decision,
+            confidence: x.confidence,
+            entry: x.price,
+            stopLoss: x.stopLoss,
+            takeProfit: x.takeProfit
+        })
+    );
+
+const paperResult =
+    runPaperTradingFramework({
+        trades
+    });
+
+const latestPrices =
+    Object.fromEntries(
+        results.map(
+            x => [
+                x.symbol,
+                x.price
+            ]
+        )
+    );
+
+const positions =
+    updatePaperPositions({
+        latestPrices
+    });
+
+const performance =
+    calculatePaperPerformance(
+        positions
+    );
 
     console.table(
         results
     );
+    console.log("");
+console.log(
+    "PAPER TRADES"
+);
+
+console.table(
+    paperResult
+);
+
+console.log("");
+console.log(
+    "POSITIONS"
+);
+
+console.table(
+    positions
+);
+
+console.log("");
+console.log(
+    "PERFORMANCE"
+);
+
+console.table([
+    performance
+]);
 
     return results;
 }

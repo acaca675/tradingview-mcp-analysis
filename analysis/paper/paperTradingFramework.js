@@ -1,5 +1,6 @@
 import {
-    openTrade
+    openTrade,
+    hasOpenTrade
 }
 from "./paperTradeManager.js";
 
@@ -19,25 +20,56 @@ export function processSignal({
 
 }) {
 
+    /*
+    Only BUY signals
+    */
+
     if (
         decision !== "BUY"
     ) {
 
         return {
+
             action:
                 "NO_TRADE"
         };
     }
+
+    /*
+    Confidence filter
+    */
 
     if (
         confidence < 70
     ) {
 
         return {
+
             action:
                 "LOW_CONFIDENCE"
         };
     }
+
+    /*
+    Prevent duplicate trades
+    */
+
+    if (
+        hasOpenTrade(symbol)
+    ) {
+
+        return {
+
+            action:
+                "ALREADY_OPEN",
+
+            symbol
+        };
+    }
+
+    /*
+    Open new trade
+    */
 
     return openTrade({
 
@@ -57,17 +89,22 @@ export function processSignal({
 }
 
 export function runPaperTradingFramework({
+
     trades = []
+
 }) {
 
     const results = [];
 
     for (
+
         const trade
+
         of trades
+
     ) {
 
-        results.push(
+        const result =
 
             processSignal({
 
@@ -88,7 +125,10 @@ export function runPaperTradingFramework({
 
                 takeProfit:
                     trade.takeProfit
-            })
+            });
+
+        results.push(
+            result
         );
     }
 

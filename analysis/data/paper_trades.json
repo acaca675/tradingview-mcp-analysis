@@ -1,46 +1,13 @@
 [
   {
-    "id": 1781929279014,
-    "symbol": "BTCUSD",
+    "id": 1782107095789,
+    "symbol": "ADAUSD",
     "direction": "BUY",
-    "entry": 61810,
-    "stopLoss": 61150,
-    "takeProfit": 63300,
+    "entry": 0.16655,
+    "stopLoss": 0.15,
+    "takeProfit": 0.2,
     "size": 1,
     "status": "OPEN",
-    "openTime": "2026-06-20T04:21:19.014Z"
-  },
-  {
-    "id": 1782106304788,
-    "symbol": "BTCUSD",
-    "direction": "BUY",
-    "entry": 60000,
-    "stopLoss": 59000,
-    "takeProfit": 62000,
-    "size": 1,
-    "status": "OPEN",
-    "openTime": "2026-06-22T05:31:44.788Z"
-  },
-  {
-    "id": 1782106328267,
-    "symbol": "BTCUSD",
-    "direction": "BUY",
-    "entry": 60000,
-    "stopLoss": 59000,
-    "takeProfit": 62000,
-    "size": 1,
-    "status": "OPEN",
-    "openTime": "2026-06-22T05:32:08.267Z"
-  },
-  {
-    "id": 1782106404776,
-    "symbol": "BTCUSD",
-    "direction": "BUY",
-    "entry": 60000,
-    "stopLoss": 59000,
-    "takeProfit": 62000,
-    "size": 1,
-    "status": "OPEN",
-    "openTime": "2026-06-22T05:33:24.776Z"
+    "openTime": "2026-06-22T05:44:55.789Z"
   }
 ]

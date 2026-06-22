@@ -95,3 +95,19 @@ export function getTrades() {
 
     return loadTrades();
 }
+export function hasOpenTrade(symbol) {
+
+    const trades =
+        loadTrades();
+
+    return trades.some(
+
+        trade =>
+
+            trade.symbol === symbol
+
+            &&
+
+            trade.status === "OPEN"
+    );
+}
