@@ -1,0 +1,7427 @@
+[
+  {
+    "symbol": "BTCUSD",
+    "entry": 78075,
+    "exit": 77695,
+    "pnl": -0.49,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77643,
+    "exit": 77363,
+    "pnl": -0.36,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77466,
+    "exit": 77346,
+    "pnl": -0.15,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77685,
+    "exit": 77639,
+    "pnl": -0.06,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77531,
+    "exit": 77435,
+    "pnl": -0.12,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77695,
+    "exit": 78123,
+    "pnl": 0.55,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77363,
+    "exit": 78128,
+    "pnl": 0.99,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77346,
+    "exit": 78066,
+    "pnl": 0.93,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77639,
+    "exit": 78252,
+    "pnl": 0.79,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77435,
+    "exit": 78660,
+    "pnl": 1.58,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78123,
+    "exit": 79124,
+    "pnl": 1.28,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78128,
+    "exit": 77630,
+    "pnl": -0.64,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78066,
+    "exit": 77861,
+    "pnl": -0.26,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78252,
+    "exit": 76792,
+    "pnl": -1.87,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78660,
+    "exit": 76849,
+    "pnl": -2.3,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 79124,
+    "exit": 77373,
+    "pnl": -2.21,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77630,
+    "exit": 76815,
+    "pnl": -1.05,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77861,
+    "exit": 76875,
+    "pnl": -1.27,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76792,
+    "exit": 76196,
+    "pnl": -0.78,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76849,
+    "exit": 76058,
+    "pnl": -1.03,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77373,
+    "exit": 76308,
+    "pnl": -1.38,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76815,
+    "exit": 76323,
+    "pnl": -0.64,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76875,
+    "exit": 76980,
+    "pnl": 0.14,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76196,
+    "exit": 77045,
+    "pnl": 1.11,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76058,
+    "exit": 77588,
+    "pnl": 2.01,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76308,
+    "exit": 75883,
+    "pnl": -0.56,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76323,
+    "exit": 75531,
+    "pnl": -1.04,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76980,
+    "exit": 75745,
+    "pnl": -1.6,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77045,
+    "exit": 75918,
+    "pnl": -1.46,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77588,
+    "exit": 76103,
+    "pnl": -1.91,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 75883,
+    "exit": 76040,
+    "pnl": 0.21,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 75531,
+    "exit": 76452,
+    "pnl": 1.22,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 75745,
+    "exit": 76388,
+    "pnl": 0.85,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 75918,
+    "exit": 76310,
+    "pnl": 0.52,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76103,
+    "exit": 77098,
+    "pnl": 1.31,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76040,
+    "exit": 77111,
+    "pnl": 1.41,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76452,
+    "exit": 77452,
+    "pnl": 1.31,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76388,
+    "exit": 78453,
+    "pnl": 2.7,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76310,
+    "exit": 78365,
+    "pnl": 2.69,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77098,
+    "exit": 78232,
+    "pnl": 1.47,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77111,
+    "exit": 78416,
+    "pnl": 1.69,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77452,
+    "exit": 78212,
+    "pnl": 0.98,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78453,
+    "exit": 78138,
+    "pnl": -0.4,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78365,
+    "exit": 78484,
+    "pnl": 0.15,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78232,
+    "exit": 78466,
+    "pnl": 0.3,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78416,
+    "exit": 78690,
+    "pnl": 0.35,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78212,
+    "exit": 78204,
+    "pnl": -0.01,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78138,
+    "exit": 78364,
+    "pnl": 0.29,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78484,
+    "exit": 78653,
+    "pnl": 0.22,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78466,
+    "exit": 78658,
+    "pnl": 0.24,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78690,
+    "exit": 78767,
+    "pnl": 0.1,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78204,
+    "exit": 78565,
+    "pnl": 0.46,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78364,
+    "exit": 80315,
+    "pnl": 2.49,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78653,
+    "exit": 79684,
+    "pnl": 1.31,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78658,
+    "exit": 78784,
+    "pnl": 0.16,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78767,
+    "exit": 80008,
+    "pnl": 1.58,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78565,
+    "exit": 80039,
+    "pnl": 1.88,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80315,
+    "exit": 79844,
+    "pnl": -0.59,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 79684,
+    "exit": 80882,
+    "pnl": 1.5,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78784,
+    "exit": 80861,
+    "pnl": 2.64,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80008,
+    "exit": 81004,
+    "pnl": 1.24,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80039,
+    "exit": 81551,
+    "pnl": 1.89,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 79844,
+    "exit": 81598,
+    "pnl": 2.2,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80882,
+    "exit": 80913,
+    "pnl": 0.04,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80861,
+    "exit": 81566,
+    "pnl": 0.87,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81004,
+    "exit": 81365,
+    "pnl": 0.45,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81551,
+    "exit": 82515,
+    "pnl": 1.18,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81598,
+    "exit": 81703,
+    "pnl": 0.13,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80913,
+    "exit": 81466,
+    "pnl": 0.68,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81566,
+    "exit": 81447,
+    "pnl": -0.15,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81365,
+    "exit": 80842,
+    "pnl": -0.64,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 82515,
+    "exit": 81528,
+    "pnl": -1.2,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81703,
+    "exit": 80859,
+    "pnl": -1.03,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81466,
+    "exit": 79877,
+    "pnl": -1.95,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81447,
+    "exit": 80094,
+    "pnl": -1.66,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80842,
+    "exit": 80017,
+    "pnl": -1.02,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81528,
+    "exit": 79568,
+    "pnl": -2.4,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80859,
+    "exit": 79679,
+    "pnl": -1.46,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 79877,
+    "exit": 80236,
+    "pnl": 0.45,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80094,
+    "exit": 80124,
+    "pnl": 0.04,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80017,
+    "exit": 80149,
+    "pnl": 0.16,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 79568,
+    "exit": 80199,
+    "pnl": 0.79,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 79679,
+    "exit": 80391,
+    "pnl": 0.89,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80236,
+    "exit": 80227,
+    "pnl": -0.01,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80124,
+    "exit": 80339,
+    "pnl": 0.27,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80149,
+    "exit": 80523,
+    "pnl": 0.47,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80199,
+    "exit": 80929,
+    "pnl": 0.91,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80391,
+    "exit": 80665,
+    "pnl": 0.34,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80227,
+    "exit": 80768,
+    "pnl": 0.67,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80339,
+    "exit": 80739,
+    "pnl": 0.5,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80523,
+    "exit": 80841,
+    "pnl": 0.39,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80929,
+    "exit": 81411,
+    "pnl": 0.6,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80665,
+    "exit": 81416,
+    "pnl": 0.93,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80768,
+    "exit": 82193,
+    "pnl": 1.76,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80739,
+    "exit": 80718,
+    "pnl": -0.03,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80841,
+    "exit": 80723,
+    "pnl": -0.15,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81411,
+    "exit": 81179,
+    "pnl": -0.28,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81416,
+    "exit": 81421,
+    "pnl": 0.01,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 82193,
+    "exit": 81944,
+    "pnl": -0.3,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80718,
+    "exit": 81736,
+    "pnl": 1.26,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80723,
+    "exit": 81024,
+    "pnl": 0.37,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81179,
+    "exit": 80849,
+    "pnl": -0.41,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81421,
+    "exit": 80759,
+    "pnl": -0.81,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81944,
+    "exit": 80319,
+    "pnl": -1.98,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81736,
+    "exit": 80813,
+    "pnl": -1.13,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81024,
+    "exit": 80491,
+    "pnl": -0.66,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80849,
+    "exit": 81240,
+    "pnl": 0.48,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80759,
+    "exit": 81002,
+    "pnl": 0.3,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80319,
+    "exit": 80499,
+    "pnl": 0.22,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80813,
+    "exit": 78788,
+    "pnl": -2.51,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80491,
+    "exit": 79614,
+    "pnl": -1.09,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81240,
+    "exit": 79284,
+    "pnl": -2.41,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81002,
+    "exit": 79013,
+    "pnl": -2.46,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80499,
+    "exit": 79725,
+    "pnl": -0.96,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78788,
+    "exit": 79229,
+    "pnl": 0.56,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 79614,
+    "exit": 81312,
+    "pnl": 2.13,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 79284,
+    "exit": 81443,
+    "pnl": 2.72,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 79013,
+    "exit": 81075,
+    "pnl": 2.61,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 79725,
+    "exit": 81068,
+    "pnl": 1.68,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 79229,
+    "exit": 80813,
+    "pnl": 2,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81312,
+    "exit": 80619,
+    "pnl": -0.85,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81443,
+    "exit": 79126,
+    "pnl": -2.84,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81075,
+    "exit": 79102,
+    "pnl": -2.43,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 81068,
+    "exit": 79062,
+    "pnl": -2.47,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80813,
+    "exit": 79056,
+    "pnl": -2.17,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 80619,
+    "exit": 78355,
+    "pnl": -2.81,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 79126,
+    "exit": 78063,
+    "pnl": -1.34,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 79102,
+    "exit": 78199,
+    "pnl": -1.14,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 79062,
+    "exit": 78233,
+    "pnl": -1.05,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 79056,
+    "exit": 78118,
+    "pnl": -1.19,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78355,
+    "exit": 77996,
+    "pnl": -0.46,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78063,
+    "exit": 78151,
+    "pnl": 0.11,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78199,
+    "exit": 78395,
+    "pnl": 0.25,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78233,
+    "exit": 78022,
+    "pnl": -0.27,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78118,
+    "exit": 78387,
+    "pnl": 0.34,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77996,
+    "exit": 77412,
+    "pnl": -0.75,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78151,
+    "exit": 76887,
+    "pnl": -1.62,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78395,
+    "exit": 77025,
+    "pnl": -1.75,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78022,
+    "exit": 77246,
+    "pnl": -0.99,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78387,
+    "exit": 76331,
+    "pnl": -2.62,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77412,
+    "exit": 76846,
+    "pnl": -0.73,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76887,
+    "exit": 76949,
+    "pnl": 0.08,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77025,
+    "exit": 76711,
+    "pnl": -0.41,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77246,
+    "exit": 77170,
+    "pnl": -0.1,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76331,
+    "exit": 76669,
+    "pnl": 0.44,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76846,
+    "exit": 76438,
+    "pnl": -0.53,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76949,
+    "exit": 76741,
+    "pnl": -0.27,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76711,
+    "exit": 76757,
+    "pnl": 0.06,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77170,
+    "exit": 76654,
+    "pnl": -0.67,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76669,
+    "exit": 77190,
+    "pnl": 0.68,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76438,
+    "exit": 77331.01,
+    "pnl": 1.17,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76741,
+    "exit": 77377.99,
+    "pnl": 0.83,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76757,
+    "exit": 77604.58,
+    "pnl": 1.1,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76654,
+    "exit": 77470.5,
+    "pnl": 1.07,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77190,
+    "exit": 78008,
+    "pnl": 1.06,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77331.01,
+    "exit": 77812,
+    "pnl": 0.62,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77377.99,
+    "exit": 77116.98,
+    "pnl": -0.34,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77604.58,
+    "exit": 77181.01,
+    "pnl": -0.55,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77470.5,
+    "exit": 77629,
+    "pnl": 0.2,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 78008,
+    "exit": 77554,
+    "pnl": -0.58,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77812,
+    "exit": 77695,
+    "pnl": -0.15,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77116.98,
+    "exit": 77320.01,
+    "pnl": 0.26,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77181.01,
+    "exit": 77342.72,
+    "pnl": 0.21,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77629,
+    "exit": 76713.02,
+    "pnl": -1.18,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77554,
+    "exit": 75760,
+    "pnl": -2.31,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77695,
+    "exit": 75451.01,
+    "pnl": -2.89,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77320.01,
+    "exit": 75546,
+    "pnl": -2.29,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77342.72,
+    "exit": 74522,
+    "pnl": -3.65,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76713.02,
+    "exit": 74714.01,
+    "pnl": -2.61,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 75760,
+    "exit": 75429.99,
+    "pnl": -0.44,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 75451.01,
+    "exit": 75892,
+    "pnl": 0.58,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 75546,
+    "exit": 76655.99,
+    "pnl": 1.47,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 74522,
+    "exit": 76653,
+    "pnl": 2.86,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 74714.01,
+    "exit": 76708.07,
+    "pnl": 2.67,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 75429.99,
+    "exit": 77213.01,
+    "pnl": 2.36,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 75892,
+    "exit": 76279,
+    "pnl": 0.51,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76655.99,
+    "exit": 76668,
+    "pnl": 0.02,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76653,
+    "exit": 76974.88,
+    "pnl": 0.42,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76708.07,
+    "exit": 76938.01,
+    "pnl": 0.3,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77213.01,
+    "exit": 77312.99,
+    "pnl": 0.13,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76279,
+    "exit": 77281,
+    "pnl": 1.31,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76668,
+    "exit": 77555.01,
+    "pnl": 1.16,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76974.88,
+    "exit": 77391,
+    "pnl": 0.54,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76938.01,
+    "exit": 77254.92,
+    "pnl": 0.41,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77312.99,
+    "exit": 76571.21,
+    "pnl": -0.96,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77281,
+    "exit": 76633.99,
+    "pnl": -0.84,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77555.01,
+    "exit": 77109,
+    "pnl": -0.58,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77391,
+    "exit": 76418.99,
+    "pnl": -1.26,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77254.92,
+    "exit": 75914,
+    "pnl": -1.74,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76571.21,
+    "exit": 75820.94,
+    "pnl": -0.98,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76633.99,
+    "exit": 75546,
+    "pnl": -1.42,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 77109,
+    "exit": 75848.2,
+    "pnl": -1.64,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 76418.99,
+    "exit": 75644.58,
+    "pnl": -1.01,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 75914,
+    "exit": 75190.02,
+    "pnl": -0.95,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 75820.94,
+    "exit": 74918,
+    "pnl": -1.19,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 75546,
+    "exit": 74330.48,
+    "pnl": -1.61,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 75848.2,
+    "exit": 73126.41,
+    "pnl": -3.59,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 75644.58,
+    "exit": 73362.99,
+    "pnl": -3.02,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 75190.02,
+    "exit": 73381.97,
+    "pnl": -2.4,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 74918,
+    "exit": 72782.02,
+    "pnl": -2.85,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 74330.48,
+    "exit": 73301,
+    "pnl": -1.39,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73126.41,
+    "exit": 73519.16,
+    "pnl": 0.54,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73362.99,
+    "exit": 73192.68,
+    "pnl": -0.23,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73381.97,
+    "exit": 73414.62,
+    "pnl": 0.04,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 72782.02,
+    "exit": 73374.75,
+    "pnl": 0.81,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73301,
+    "exit": 73697,
+    "pnl": 0.54,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73519.16,
+    "exit": 73408.12,
+    "pnl": -0.15,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73192.68,
+    "exit": 73373.29,
+    "pnl": 0.25,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73414.62,
+    "exit": 73425.11,
+    "pnl": 0.01,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73374.75,
+    "exit": 73449.98,
+    "pnl": 0.1,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73697,
+    "exit": 73499.16,
+    "pnl": -0.27,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73408.12,
+    "exit": 73807.52,
+    "pnl": 0.54,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73373.29,
+    "exit": 73905.99,
+    "pnl": 0.73,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73425.11,
+    "exit": 73762.15,
+    "pnl": 0.46,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73449.98,
+    "exit": 74047.01,
+    "pnl": 0.81,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73499.16,
+    "exit": 73759.34,
+    "pnl": 0.35,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73807.52,
+    "exit": 73846.56,
+    "pnl": 0.05,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73905.99,
+    "exit": 73545.44,
+    "pnl": -0.49,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73762.15,
+    "exit": 73458.96,
+    "pnl": -0.41,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 74047.01,
+    "exit": 73567.99,
+    "pnl": -0.65,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73759.34,
+    "exit": 73666.48,
+    "pnl": -0.13,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73846.56,
+    "exit": 72712.58,
+    "pnl": -1.54,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73545.44,
+    "exit": 72381.24,
+    "pnl": -1.58,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73458.96,
+    "exit": 71003.72,
+    "pnl": -3.34,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73567.99,
+    "exit": 71510.42,
+    "pnl": -2.8,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 73666.48,
+    "exit": 71313.86,
+    "pnl": -3.19,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 72712.58,
+    "exit": 70848.98,
+    "pnl": -2.56,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 72381.24,
+    "exit": 70023,
+    "pnl": -3.26,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 71003.72,
+    "exit": 69352.45,
+    "pnl": -2.33,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 71510.42,
+    "exit": 67176.99,
+    "pnl": -6.06,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 71313.86,
+    "exit": 67207,
+    "pnl": -5.76,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 70848.98,
+    "exit": 66668.6,
+    "pnl": -5.9,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 70023,
+    "exit": 65761,
+    "pnl": -6.09,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 69352.45,
+    "exit": 67139.63,
+    "pnl": -3.19,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 67176.99,
+    "exit": 66980.38,
+    "pnl": -0.29,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 67207,
+    "exit": 65979.71,
+    "pnl": -1.83,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 66668.6,
+    "exit": 65371.67,
+    "pnl": -1.95,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 65761,
+    "exit": 64045.64,
+    "pnl": -2.61,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 67139.63,
+    "exit": 64291.37,
+    "pnl": -4.24,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 66980.38,
+    "exit": 63532.67,
+    "pnl": -5.15,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 65979.71,
+    "exit": 62479.4,
+    "pnl": -5.31,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 65371.67,
+    "exit": 63824.29,
+    "pnl": -2.37,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 64045.64,
+    "exit": 63546.64,
+    "pnl": -0.78,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 64291.37,
+    "exit": 63814.8,
+    "pnl": -0.74,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 63532.67,
+    "exit": 62658.93,
+    "pnl": -1.38,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 62479.4,
+    "exit": 63056.24,
+    "pnl": 0.92,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 63824.29,
+    "exit": 61905.2,
+    "pnl": -3.01,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 63546.64,
+    "exit": 60409.1,
+    "pnl": -4.94,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 63814.8,
+    "exit": 60282.01,
+    "pnl": -5.54,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 62658.93,
+    "exit": 61042.14,
+    "pnl": -2.58,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 63056.24,
+    "exit": 60668,
+    "pnl": -3.79,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 61905.2,
+    "exit": 60961.83,
+    "pnl": -1.52,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 60409.1,
+    "exit": 60777.96,
+    "pnl": 0.61,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 60282.01,
+    "exit": 60749.01,
+    "pnl": 0.77,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 61042.14,
+    "exit": 60572.96,
+    "pnl": -0.77,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 60668,
+    "exit": 60858.64,
+    "pnl": 0.31,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 60961.83,
+    "exit": 61676.39,
+    "pnl": 1.17,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 60777.96,
+    "exit": 62374.66,
+    "pnl": 2.63,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 60749.01,
+    "exit": 62589.68,
+    "pnl": 3.03,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 60572.96,
+    "exit": 62059.22,
+    "pnl": 2.45,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 60858.64,
+    "exit": 61299.04,
+    "pnl": 0.72,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 61676.39,
+    "exit": 63315.72,
+    "pnl": 2.66,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 62374.66,
+    "exit": 63086,
+    "pnl": 1.14,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 62589.68,
+    "exit": 63239.99,
+    "pnl": 1.04,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 62059.22,
+    "exit": 63440.41,
+    "pnl": 2.23,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 61299.04,
+    "exit": 63740.09,
+    "pnl": 3.98,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 63315.72,
+    "exit": 63352.59,
+    "pnl": 0.06,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 63086,
+    "exit": 63061.78,
+    "pnl": -0.04,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 63239.99,
+    "exit": 62847.71,
+    "pnl": -0.62,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 63440.41,
+    "exit": 63164.86,
+    "pnl": -0.43,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 63740.09,
+    "exit": 62664.59,
+    "pnl": -1.69,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 63352.59,
+    "exit": 61086.71,
+    "pnl": -3.58,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 63061.78,
+    "exit": 62051.69,
+    "pnl": -1.6,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 62847.71,
+    "exit": 61685.44,
+    "pnl": -1.85,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "BTCUSD",
+    "entry": 63164.86,
+    "exit": 61810.83,
+    "pnl": -2.14,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2141.12,
+    "exit": 2086.58,
+    "pnl": -2.55,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2149.48,
+    "exit": 2083.58,
+    "pnl": -3.07,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2112.8,
+    "exit": 2114.7,
+    "pnl": 0.09,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2114.45,
+    "exit": 2236.22,
+    "pnl": 5.76,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2115.38,
+    "exit": 2241.68,
+    "pnl": 5.97,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2086.58,
+    "exit": 2256.98,
+    "pnl": 8.17,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2083.58,
+    "exit": 2256.45,
+    "pnl": 8.3,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2114.7,
+    "exit": 2220.9,
+    "pnl": 5.02,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2236.22,
+    "exit": 2210.1,
+    "pnl": -1.17,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2241.68,
+    "exit": 2183.62,
+    "pnl": -2.59,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2256.98,
+    "exit": 2178.5,
+    "pnl": -3.48,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2256.45,
+    "exit": 2186.35,
+    "pnl": -3.11,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2220.9,
+    "exit": 2183.48,
+    "pnl": -1.68,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2210.1,
+    "exit": 2209.08,
+    "pnl": -0.05,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2183.62,
+    "exit": 2212.82,
+    "pnl": 1.34,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2178.5,
+    "exit": 2195.7,
+    "pnl": 0.79,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2186.35,
+    "exit": 2196.12,
+    "pnl": 0.45,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2183.48,
+    "exit": 2186.18,
+    "pnl": 0.12,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2209.08,
+    "exit": 2219.78,
+    "pnl": 0.48,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2212.82,
+    "exit": 2246.6,
+    "pnl": 1.53,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2195.7,
+    "exit": 2256.65,
+    "pnl": 2.78,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2196.12,
+    "exit": 2205.5,
+    "pnl": 0.43,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2186.18,
+    "exit": 2190.68,
+    "pnl": 0.21,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2219.78,
+    "exit": 2186.1,
+    "pnl": -1.52,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2246.6,
+    "exit": 2192.88,
+    "pnl": -2.39,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2256.65,
+    "exit": 2226.92,
+    "pnl": -1.32,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2205.5,
+    "exit": 2254.88,
+    "pnl": 2.24,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2190.68,
+    "exit": 2362.1,
+    "pnl": 7.82,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2186.1,
+    "exit": 2365.45,
+    "pnl": 8.2,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2192.88,
+    "exit": 2388.8,
+    "pnl": 8.93,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2226.92,
+    "exit": 2375.28,
+    "pnl": 6.66,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2254.88,
+    "exit": 2335.98,
+    "pnl": 3.6,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2362.1,
+    "exit": 2313.95,
+    "pnl": -2.04,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2365.45,
+    "exit": 2334.92,
+    "pnl": -1.29,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2388.8,
+    "exit": 2334.5,
+    "pnl": -2.27,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2375.28,
+    "exit": 2328.95,
+    "pnl": -1.95,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2335.98,
+    "exit": 2333.78,
+    "pnl": -0.09,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2313.95,
+    "exit": 2342.08,
+    "pnl": 1.22,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2334.92,
+    "exit": 2364.5,
+    "pnl": 1.27,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2334.5,
+    "exit": 2361.48,
+    "pnl": 1.16,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2328.95,
+    "exit": 2354.9,
+    "pnl": 1.11,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2333.78,
+    "exit": 2339.85,
+    "pnl": 0.26,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2342.08,
+    "exit": 2341.42,
+    "pnl": -0.03,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2364.5,
+    "exit": 2316.95,
+    "pnl": -2.01,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2361.48,
+    "exit": 2351.22,
+    "pnl": -0.43,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2354.9,
+    "exit": 2345.52,
+    "pnl": -0.4,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2339.85,
+    "exit": 2329.65,
+    "pnl": -0.44,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2341.42,
+    "exit": 2355.82,
+    "pnl": 0.62,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2316.95,
+    "exit": 2373.48,
+    "pnl": 2.44,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2351.22,
+    "exit": 2452.95,
+    "pnl": 4.33,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2345.52,
+    "exit": 2428.3,
+    "pnl": 3.53,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2329.65,
+    "exit": 2280.88,
+    "pnl": -2.09,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2355.82,
+    "exit": 2284.2,
+    "pnl": -3.04,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2373.48,
+    "exit": 2294.38,
+    "pnl": -3.33,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2452.95,
+    "exit": 2319.68,
+    "pnl": -5.43,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2428.3,
+    "exit": 2300.68,
+    "pnl": -5.26,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2280.88,
+    "exit": 2339.52,
+    "pnl": 2.57,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2284.2,
+    "exit": 2322.78,
+    "pnl": 1.69,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2294.38,
+    "exit": 2314.9,
+    "pnl": 0.89,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2319.68,
+    "exit": 2324.48,
+    "pnl": 0.21,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2300.68,
+    "exit": 2309.2,
+    "pnl": 0.37,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2339.52,
+    "exit": 2307.7,
+    "pnl": -1.36,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2322.78,
+    "exit": 2319.85,
+    "pnl": -0.13,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2314.9,
+    "exit": 2326.52,
+    "pnl": 0.5,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2324.48,
+    "exit": 2364.38,
+    "pnl": 1.72,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2309.2,
+    "exit": 2388.22,
+    "pnl": 3.42,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2307.7,
+    "exit": 2406.02,
+    "pnl": 4.26,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2319.85,
+    "exit": 2386.7,
+    "pnl": 2.88,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2326.52,
+    "exit": 2391.58,
+    "pnl": 2.8,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2364.38,
+    "exit": 2373.5,
+    "pnl": 0.39,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2388.22,
+    "exit": 2348.65,
+    "pnl": -1.66,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2406.02,
+    "exit": 2340.95,
+    "pnl": -2.7,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2386.7,
+    "exit": 2329.8,
+    "pnl": -2.38,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2391.58,
+    "exit": 2327.05,
+    "pnl": -2.7,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2373.5,
+    "exit": 2324.1,
+    "pnl": -2.08,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2348.65,
+    "exit": 2333.78,
+    "pnl": -0.63,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2340.95,
+    "exit": 2307.1,
+    "pnl": -1.45,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2329.8,
+    "exit": 2316.15,
+    "pnl": -0.59,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2327.05,
+    "exit": 2326.28,
+    "pnl": -0.03,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2324.1,
+    "exit": 2317.25,
+    "pnl": -0.29,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2333.78,
+    "exit": 2328.35,
+    "pnl": -0.23,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2307.1,
+    "exit": 2389.62,
+    "pnl": 3.58,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2316.15,
+    "exit": 2383.75,
+    "pnl": 2.92,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2326.28,
+    "exit": 2320.62,
+    "pnl": -0.24,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2317.25,
+    "exit": 2314.1,
+    "pnl": -0.14,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2328.35,
+    "exit": 2278.05,
+    "pnl": -2.16,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2389.62,
+    "exit": 2292.32,
+    "pnl": -4.07,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2383.75,
+    "exit": 2307.15,
+    "pnl": -3.21,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2320.62,
+    "exit": 2288.5,
+    "pnl": -1.38,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2314.1,
+    "exit": 2286.95,
+    "pnl": -1.17,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2278.05,
+    "exit": 2277.98,
+    "pnl": 0,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2292.32,
+    "exit": 2285.52,
+    "pnl": -0.3,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2307.15,
+    "exit": 2295.42,
+    "pnl": -0.51,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2288.5,
+    "exit": 2292.12,
+    "pnl": 0.16,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2286.95,
+    "exit": 2327.15,
+    "pnl": 1.76,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2277.98,
+    "exit": 2325.48,
+    "pnl": 2.09,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2285.52,
+    "exit": 2316.4,
+    "pnl": 1.35,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2295.42,
+    "exit": 2266.68,
+    "pnl": -1.25,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2292.12,
+    "exit": 2243.28,
+    "pnl": -2.13,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2327.15,
+    "exit": 2271.78,
+    "pnl": -2.38,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2325.48,
+    "exit": 2238.22,
+    "pnl": -3.75,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2316.4,
+    "exit": 2255.82,
+    "pnl": -2.62,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2266.68,
+    "exit": 2265.02,
+    "pnl": -0.07,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2243.28,
+    "exit": 2256.3,
+    "pnl": 0.58,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2271.78,
+    "exit": 2263.9,
+    "pnl": -0.35,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2238.22,
+    "exit": 2259.08,
+    "pnl": 0.93,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2255.82,
+    "exit": 2279.48,
+    "pnl": 1.05,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2265.02,
+    "exit": 2286.72,
+    "pnl": 0.96,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2256.3,
+    "exit": 2301.08,
+    "pnl": 1.98,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2263.9,
+    "exit": 2301.62,
+    "pnl": 1.67,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2259.08,
+    "exit": 2284.9,
+    "pnl": 1.14,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2279.48,
+    "exit": 2319,
+    "pnl": 1.73,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2286.72,
+    "exit": 2390.3,
+    "pnl": 4.53,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2301.08,
+    "exit": 2359.7,
+    "pnl": 2.55,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2301.62,
+    "exit": 2335.62,
+    "pnl": 1.48,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2284.9,
+    "exit": 2355.05,
+    "pnl": 3.07,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2319,
+    "exit": 2350.12,
+    "pnl": 1.34,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2390.3,
+    "exit": 2358.9,
+    "pnl": -1.31,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2359.7,
+    "exit": 2381.1,
+    "pnl": 0.91,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2335.62,
+    "exit": 2376.92,
+    "pnl": 1.77,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2355.05,
+    "exit": 2388.6,
+    "pnl": 1.42,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2350.12,
+    "exit": 2365.22,
+    "pnl": 0.64,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2358.9,
+    "exit": 2382.78,
+    "pnl": 1.01,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2381.1,
+    "exit": 2364.15,
+    "pnl": -0.71,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2376.92,
+    "exit": 2366.4,
+    "pnl": -0.44,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2388.6,
+    "exit": 2394.48,
+    "pnl": 0.25,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2365.22,
+    "exit": 2405.42,
+    "pnl": 1.7,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2382.78,
+    "exit": 2358.12,
+    "pnl": -1.03,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2364.15,
+    "exit": 2348.92,
+    "pnl": -0.64,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2366.4,
+    "exit": 2329.1,
+    "pnl": -1.58,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2394.48,
+    "exit": 2327.75,
+    "pnl": -2.79,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2405.42,
+    "exit": 2334.02,
+    "pnl": -2.97,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2358.12,
+    "exit": 2333.28,
+    "pnl": -1.05,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2348.92,
+    "exit": 2291.5,
+    "pnl": -2.44,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2329.1,
+    "exit": 2289.15,
+    "pnl": -1.72,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2327.75,
+    "exit": 2286.58,
+    "pnl": -1.77,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2334.02,
+    "exit": 2281.88,
+    "pnl": -2.23,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2333.28,
+    "exit": 2283.55,
+    "pnl": -2.13,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2291.5,
+    "exit": 2284.32,
+    "pnl": -0.31,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2289.15,
+    "exit": 2289.58,
+    "pnl": 0.02,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2286.58,
+    "exit": 2305.55,
+    "pnl": 0.83,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2281.88,
+    "exit": 2352.62,
+    "pnl": 3.1,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2283.55,
+    "exit": 2332.58,
+    "pnl": 2.15,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2284.32,
+    "exit": 2330.2,
+    "pnl": 2.01,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2289.58,
+    "exit": 2328.92,
+    "pnl": 1.72,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2305.55,
+    "exit": 2329.28,
+    "pnl": 1.03,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2352.62,
+    "exit": 2337.22,
+    "pnl": -0.65,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2332.58,
+    "exit": 2333.55,
+    "pnl": 0.04,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2330.2,
+    "exit": 2310.68,
+    "pnl": -0.84,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2328.92,
+    "exit": 2287.78,
+    "pnl": -1.77,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2329.28,
+    "exit": 2288.5,
+    "pnl": -1.75,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2337.22,
+    "exit": 2263.05,
+    "pnl": -3.17,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2333.55,
+    "exit": 2284.45,
+    "pnl": -2.1,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2310.68,
+    "exit": 2280.82,
+    "pnl": -1.29,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2287.78,
+    "exit": 2306.35,
+    "pnl": 0.81,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2288.5,
+    "exit": 2316.3,
+    "pnl": 1.21,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2263.05,
+    "exit": 2283.88,
+    "pnl": 0.92,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2284.45,
+    "exit": 2249.4,
+    "pnl": -1.53,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2280.82,
+    "exit": 2262.65,
+    "pnl": -0.8,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2306.35,
+    "exit": 2265.32,
+    "pnl": -1.78,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2316.3,
+    "exit": 2255.88,
+    "pnl": -2.61,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2283.88,
+    "exit": 2266.08,
+    "pnl": -0.78,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2249.4,
+    "exit": 2260.6,
+    "pnl": 0.5,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2262.65,
+    "exit": 2316.48,
+    "pnl": 2.38,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2265.32,
+    "exit": 2298.1,
+    "pnl": 1.45,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2255.88,
+    "exit": 2290.98,
+    "pnl": 1.56,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2266.08,
+    "exit": 2262.6,
+    "pnl": -0.15,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2260.6,
+    "exit": 2256.88,
+    "pnl": -0.16,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2316.48,
+    "exit": 2253.45,
+    "pnl": -2.72,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2298.1,
+    "exit": 2223.12,
+    "pnl": -3.26,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2290.98,
+    "exit": 2219.12,
+    "pnl": -3.14,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2262.6,
+    "exit": 2114.35,
+    "pnl": -6.55,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2256.88,
+    "exit": 2123.9,
+    "pnl": -5.89,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2253.45,
+    "exit": 2120.05,
+    "pnl": -5.92,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2223.12,
+    "exit": 2150.1,
+    "pnl": -3.28,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2219.12,
+    "exit": 2095.6,
+    "pnl": -5.57,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2114.35,
+    "exit": 2115.32,
+    "pnl": 0.05,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2123.9,
+    "exit": 2134.4,
+    "pnl": 0.49,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2120.05,
+    "exit": 2132.2,
+    "pnl": 0.57,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2150.1,
+    "exit": 2131.88,
+    "pnl": -0.85,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2095.6,
+    "exit": 2116.48,
+    "pnl": 1,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2115.32,
+    "exit": 2119.45,
+    "pnl": 0.2,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2134.4,
+    "exit": 2117.08,
+    "pnl": -0.81,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2132.2,
+    "exit": 2109.45,
+    "pnl": -1.07,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2131.88,
+    "exit": 2111.65,
+    "pnl": -0.95,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2116.48,
+    "exit": 2129.45,
+    "pnl": 0.61,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2119.45,
+    "exit": 2132.22,
+    "pnl": 0.6,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2117.08,
+    "exit": 2133.58,
+    "pnl": 0.78,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2109.45,
+    "exit": 2134.52,
+    "pnl": 1.19,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2111.65,
+    "exit": 2141.18,
+    "pnl": 1.4,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2129.45,
+    "exit": 2143.28,
+    "pnl": 0.65,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2132.22,
+    "exit": 2135.92,
+    "pnl": 0.17,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2133.58,
+    "exit": 2115.18,
+    "pnl": -0.86,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2134.52,
+    "exit": 2125.88,
+    "pnl": -0.4,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2141.18,
+    "exit": 2137.05,
+    "pnl": -0.19,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2143.28,
+    "exit": 2128.15,
+    "pnl": -0.71,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2135.92,
+    "exit": 2132.28,
+    "pnl": -0.17,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2115.18,
+    "exit": 2119.82,
+    "pnl": 0.22,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2125.88,
+    "exit": 2132.85,
+    "pnl": 0.33,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2137.05,
+    "exit": 2120.52,
+    "pnl": -0.77,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2128.15,
+    "exit": 2070.38,
+    "pnl": -2.71,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2132.28,
+    "exit": 2102.82,
+    "pnl": -1.38,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2119.82,
+    "exit": 2103.4,
+    "pnl": -0.77,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2132.85,
+    "exit": 2114.38,
+    "pnl": -0.87,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2120.52,
+    "exit": 2115.5,
+    "pnl": -0.24,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2070.38,
+    "exit": 2134.72,
+    "pnl": 3.11,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2102.82,
+    "exit": 2107.58,
+    "pnl": 0.23,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2103.4,
+    "exit": 2095.68,
+    "pnl": -0.37,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2114.38,
+    "exit": 2091.78,
+    "pnl": -1.07,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2115.5,
+    "exit": 2095.28,
+    "pnl": -0.96,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2134.72,
+    "exit": 2124.55,
+    "pnl": -0.48,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2107.58,
+    "exit": 2076.88,
+    "pnl": -1.46,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2095.68,
+    "exit": 2075.08,
+    "pnl": -0.98,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2091.78,
+    "exit": 2080.4,
+    "pnl": -0.54,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2095.28,
+    "exit": 2068.98,
+    "pnl": -1.26,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2124.55,
+    "exit": 2082.45,
+    "pnl": -1.98,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2076.88,
+    "exit": 2075.7,
+    "pnl": -0.06,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2075.08,
+    "exit": 2066.52,
+    "pnl": -0.41,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2080.4,
+    "exit": 2060.3,
+    "pnl": -0.97,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2068.98,
+    "exit": 2024.98,
+    "pnl": -2.13,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2082.45,
+    "exit": 1978.2,
+    "pnl": -5.01,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2075.7,
+    "exit": 1985.28,
+    "pnl": -4.36,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2066.52,
+    "exit": 1989.08,
+    "pnl": -3.75,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2060.3,
+    "exit": 2009.72,
+    "pnl": -2.45,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2024.98,
+    "exit": 2010.68,
+    "pnl": -0.71,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1978.2,
+    "exit": 2009.28,
+    "pnl": 1.57,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1985.28,
+    "exit": 2005.32,
+    "pnl": 1.01,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1989.08,
+    "exit": 2003.12,
+    "pnl": 0.71,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2009.72,
+    "exit": 1996.8,
+    "pnl": -0.64,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2010.68,
+    "exit": 2037.52,
+    "pnl": 1.33,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2009.28,
+    "exit": 2014.98,
+    "pnl": 0.28,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2005.32,
+    "exit": 2012.72,
+    "pnl": 0.37,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2003.12,
+    "exit": 1997.18,
+    "pnl": -0.3,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1996.8,
+    "exit": 1981.48,
+    "pnl": -0.77,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2037.52,
+    "exit": 1987.3,
+    "pnl": -2.46,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2014.98,
+    "exit": 1974.8,
+    "pnl": -1.99,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2012.72,
+    "exit": 2002.28,
+    "pnl": -0.52,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1997.18,
+    "exit": 1993.68,
+    "pnl": -0.18,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1981.48,
+    "exit": 1994,
+    "pnl": 0.63,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1987.3,
+    "exit": 1976.4,
+    "pnl": -0.55,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1974.8,
+    "exit": 1973.25,
+    "pnl": -0.08,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 2002.28,
+    "exit": 1917.5,
+    "pnl": -4.23,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1993.68,
+    "exit": 1904.8,
+    "pnl": -4.46,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1994,
+    "exit": 1864.85,
+    "pnl": -6.48,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1976.4,
+    "exit": 1848.58,
+    "pnl": -6.47,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1973.25,
+    "exit": 1877.65,
+    "pnl": -4.84,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1917.5,
+    "exit": 1874.18,
+    "pnl": -2.26,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1904.8,
+    "exit": 1830.12,
+    "pnl": -3.92,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1864.85,
+    "exit": 1778.6,
+    "pnl": -4.63,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1848.58,
+    "exit": 1791.28,
+    "pnl": -3.1,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1877.65,
+    "exit": 1803.3,
+    "pnl": -3.96,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1874.18,
+    "exit": 1771.52,
+    "pnl": -5.48,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1830.12,
+    "exit": 1776.62,
+    "pnl": -2.92,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1778.6,
+    "exit": 1770.05,
+    "pnl": -0.48,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1791.28,
+    "exit": 1771.58,
+    "pnl": -1.1,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1803.3,
+    "exit": 1757.95,
+    "pnl": -2.51,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1771.52,
+    "exit": 1742.7,
+    "pnl": -1.63,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1776.62,
+    "exit": 1662.5,
+    "pnl": -6.42,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1770.05,
+    "exit": 1656.15,
+    "pnl": -6.43,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1771.58,
+    "exit": 1607.22,
+    "pnl": -9.28,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1757.95,
+    "exit": 1603.8,
+    "pnl": -8.77,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1742.7,
+    "exit": 1696.65,
+    "pnl": -2.64,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1662.5,
+    "exit": 1655.88,
+    "pnl": -0.4,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1656.15,
+    "exit": 1659.8,
+    "pnl": 0.22,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1607.22,
+    "exit": 1693.05,
+    "pnl": 5.34,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1603.8,
+    "exit": 1681.95,
+    "pnl": 4.87,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1696.65,
+    "exit": 1687.28,
+    "pnl": -0.55,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1655.88,
+    "exit": 1662.62,
+    "pnl": 0.41,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1659.8,
+    "exit": 1685.55,
+    "pnl": 1.55,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1693.05,
+    "exit": 1674.02,
+    "pnl": -1.12,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1681.95,
+    "exit": 1676.15,
+    "pnl": -0.34,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1687.28,
+    "exit": 1630.95,
+    "pnl": -3.34,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1662.62,
+    "exit": 1658.8,
+    "pnl": -0.23,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1685.55,
+    "exit": 1644.68,
+    "pnl": -2.42,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ETHUSD",
+    "entry": 1674.02,
+    "exit": 1641.8,
+    "pnl": -1.92,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25219,
+    "exit": 0.25158,
+    "pnl": -0.24,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2514,
+    "exit": 0.2499,
+    "pnl": -0.6,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25049,
+    "exit": 0.24905,
+    "pnl": -0.57,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25169,
+    "exit": 0.25038,
+    "pnl": -0.52,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25186,
+    "exit": 0.24972,
+    "pnl": -0.85,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25158,
+    "exit": 0.25164,
+    "pnl": 0.02,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2499,
+    "exit": 0.25362,
+    "pnl": 1.49,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24905,
+    "exit": 0.25291,
+    "pnl": 1.55,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25038,
+    "exit": 0.25282,
+    "pnl": 0.97,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24972,
+    "exit": 0.25287,
+    "pnl": 1.26,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25164,
+    "exit": 0.25405,
+    "pnl": 0.96,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25362,
+    "exit": 0.24753,
+    "pnl": -2.4,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25291,
+    "exit": 0.24758,
+    "pnl": -2.11,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25282,
+    "exit": 0.24432,
+    "pnl": -3.36,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25287,
+    "exit": 0.24528,
+    "pnl": -3,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25405,
+    "exit": 0.2482,
+    "pnl": -2.3,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24753,
+    "exit": 0.24727,
+    "pnl": -0.11,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24758,
+    "exit": 0.24702,
+    "pnl": -0.23,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24432,
+    "exit": 0.24558,
+    "pnl": 0.52,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24528,
+    "exit": 0.24657,
+    "pnl": 0.53,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2482,
+    "exit": 0.2473,
+    "pnl": -0.36,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24727,
+    "exit": 0.24685,
+    "pnl": -0.17,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24702,
+    "exit": 0.24891,
+    "pnl": 0.77,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24558,
+    "exit": 0.2495,
+    "pnl": 1.6,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24657,
+    "exit": 0.25122,
+    "pnl": 1.89,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2473,
+    "exit": 0.24403,
+    "pnl": -1.32,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24685,
+    "exit": 0.24158,
+    "pnl": -2.13,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24891,
+    "exit": 0.24456,
+    "pnl": -1.75,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2495,
+    "exit": 0.2467,
+    "pnl": -1.12,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25122,
+    "exit": 0.24642,
+    "pnl": -1.91,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24403,
+    "exit": 0.24619,
+    "pnl": 0.89,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24158,
+    "exit": 0.24743,
+    "pnl": 2.42,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24456,
+    "exit": 0.24636,
+    "pnl": 0.74,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2467,
+    "exit": 0.24611,
+    "pnl": -0.24,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24642,
+    "exit": 0.24862,
+    "pnl": 0.89,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24619,
+    "exit": 0.24879,
+    "pnl": 1.06,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24743,
+    "exit": 0.24781,
+    "pnl": 0.15,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24636,
+    "exit": 0.25019,
+    "pnl": 1.55,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24611,
+    "exit": 0.2497,
+    "pnl": 1.46,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24862,
+    "exit": 0.24821,
+    "pnl": -0.16,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24879,
+    "exit": 0.24811,
+    "pnl": -0.27,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24781,
+    "exit": 0.24764,
+    "pnl": -0.07,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25019,
+    "exit": 0.24821,
+    "pnl": -0.79,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2497,
+    "exit": 0.25002,
+    "pnl": 0.13,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24821,
+    "exit": 0.25113,
+    "pnl": 1.18,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24811,
+    "exit": 0.25011,
+    "pnl": 0.81,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24764,
+    "exit": 0.24812,
+    "pnl": 0.19,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24821,
+    "exit": 0.24902,
+    "pnl": 0.33,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25002,
+    "exit": 0.24976,
+    "pnl": -0.1,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25113,
+    "exit": 0.25068,
+    "pnl": -0.18,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25011,
+    "exit": 0.25078,
+    "pnl": 0.27,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24812,
+    "exit": 0.24952,
+    "pnl": 0.56,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24902,
+    "exit": 0.25347,
+    "pnl": 1.79,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24976,
+    "exit": 0.25176,
+    "pnl": 0.8,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25068,
+    "exit": 0.24855,
+    "pnl": -0.85,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25078,
+    "exit": 0.25048,
+    "pnl": -0.12,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24952,
+    "exit": 0.251,
+    "pnl": 0.59,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25347,
+    "exit": 0.24983,
+    "pnl": -1.44,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25176,
+    "exit": 0.25265,
+    "pnl": 0.35,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24855,
+    "exit": 0.25663,
+    "pnl": 3.25,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25048,
+    "exit": 0.25846,
+    "pnl": 3.19,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.251,
+    "exit": 0.25682,
+    "pnl": 2.32,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24983,
+    "exit": 0.25866,
+    "pnl": 3.53,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25265,
+    "exit": 0.26204,
+    "pnl": 3.72,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25663,
+    "exit": 0.26391,
+    "pnl": 2.84,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25846,
+    "exit": 0.26475,
+    "pnl": 2.43,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25682,
+    "exit": 0.27164,
+    "pnl": 5.77,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25866,
+    "exit": 0.26779,
+    "pnl": 3.53,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26204,
+    "exit": 0.2663,
+    "pnl": 1.63,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26391,
+    "exit": 0.26677,
+    "pnl": 1.08,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26475,
+    "exit": 0.26388,
+    "pnl": -0.33,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27164,
+    "exit": 0.26849,
+    "pnl": -1.16,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26779,
+    "exit": 0.26809,
+    "pnl": 0.11,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2663,
+    "exit": 0.26205,
+    "pnl": -1.6,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26677,
+    "exit": 0.26316,
+    "pnl": -1.35,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26388,
+    "exit": 0.26275,
+    "pnl": -0.43,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26849,
+    "exit": 0.26203,
+    "pnl": -2.41,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26809,
+    "exit": 0.26193,
+    "pnl": -2.3,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26205,
+    "exit": 0.26454,
+    "pnl": 0.95,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26316,
+    "exit": 0.26928,
+    "pnl": 2.33,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26275,
+    "exit": 0.27161,
+    "pnl": 3.37,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26203,
+    "exit": 0.27351,
+    "pnl": 4.38,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26193,
+    "exit": 0.27636,
+    "pnl": 5.51,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26454,
+    "exit": 0.27508,
+    "pnl": 3.98,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26928,
+    "exit": 0.27375,
+    "pnl": 1.66,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27161,
+    "exit": 0.27021,
+    "pnl": -0.52,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27351,
+    "exit": 0.27234,
+    "pnl": -0.43,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27636,
+    "exit": 0.27087,
+    "pnl": -1.99,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27508,
+    "exit": 0.27015,
+    "pnl": -1.79,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27375,
+    "exit": 0.27089,
+    "pnl": -1.04,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27021,
+    "exit": 0.27275,
+    "pnl": 0.94,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27234,
+    "exit": 0.28159,
+    "pnl": 3.4,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27087,
+    "exit": 0.28681,
+    "pnl": 5.88,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27015,
+    "exit": 0.28242,
+    "pnl": 4.54,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27089,
+    "exit": 0.27626,
+    "pnl": 1.98,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27275,
+    "exit": 0.27749,
+    "pnl": 1.74,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.28159,
+    "exit": 0.27931,
+    "pnl": -0.81,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.28681,
+    "exit": 0.28239,
+    "pnl": -1.54,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.28242,
+    "exit": 0.28114,
+    "pnl": -0.45,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27626,
+    "exit": 0.28047,
+    "pnl": 1.52,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27749,
+    "exit": 0.27708,
+    "pnl": -0.15,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27931,
+    "exit": 0.2769,
+    "pnl": -0.86,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.28239,
+    "exit": 0.27435,
+    "pnl": -2.85,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.28114,
+    "exit": 0.26898,
+    "pnl": -4.33,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.28047,
+    "exit": 0.27196,
+    "pnl": -3.03,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27708,
+    "exit": 0.27102,
+    "pnl": -2.19,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2769,
+    "exit": 0.27402,
+    "pnl": -1.04,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27435,
+    "exit": 0.27304,
+    "pnl": -0.48,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26898,
+    "exit": 0.27058,
+    "pnl": 0.59,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27196,
+    "exit": 0.26199,
+    "pnl": -3.67,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27102,
+    "exit": 0.26378,
+    "pnl": -2.67,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27402,
+    "exit": 0.2647,
+    "pnl": -3.4,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27304,
+    "exit": 0.26291,
+    "pnl": -3.71,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27058,
+    "exit": 0.26454,
+    "pnl": -2.23,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26199,
+    "exit": 0.26403,
+    "pnl": 0.78,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26378,
+    "exit": 0.27016,
+    "pnl": 2.42,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2647,
+    "exit": 0.2738,
+    "pnl": 3.44,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26291,
+    "exit": 0.27044,
+    "pnl": 2.86,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26454,
+    "exit": 0.26975,
+    "pnl": 1.97,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26403,
+    "exit": 0.2684,
+    "pnl": 1.66,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27016,
+    "exit": 0.2672,
+    "pnl": -1.1,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2738,
+    "exit": 0.25826,
+    "pnl": -5.68,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.27044,
+    "exit": 0.26091,
+    "pnl": -3.52,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26975,
+    "exit": 0.26141,
+    "pnl": -3.09,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2684,
+    "exit": 0.26111,
+    "pnl": -2.72,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2672,
+    "exit": 0.25524,
+    "pnl": -4.48,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25826,
+    "exit": 0.25395,
+    "pnl": -1.67,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26091,
+    "exit": 0.25555,
+    "pnl": -2.05,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26141,
+    "exit": 0.25498,
+    "pnl": -2.46,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.26111,
+    "exit": 0.25506,
+    "pnl": -2.32,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25524,
+    "exit": 0.25429,
+    "pnl": -0.37,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25395,
+    "exit": 0.25619,
+    "pnl": 0.88,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25555,
+    "exit": 0.25661,
+    "pnl": 0.41,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25498,
+    "exit": 0.25517,
+    "pnl": 0.07,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25506,
+    "exit": 0.25502,
+    "pnl": -0.02,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25429,
+    "exit": 0.25215,
+    "pnl": -0.84,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25619,
+    "exit": 0.24999,
+    "pnl": -2.42,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25661,
+    "exit": 0.24934,
+    "pnl": -2.83,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25517,
+    "exit": 0.25049,
+    "pnl": -1.83,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25502,
+    "exit": 0.2483,
+    "pnl": -2.64,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25215,
+    "exit": 0.2506,
+    "pnl": -0.61,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24999,
+    "exit": 0.2515,
+    "pnl": 0.6,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24934,
+    "exit": 0.25152,
+    "pnl": 0.87,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25049,
+    "exit": 0.25244,
+    "pnl": 0.78,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2483,
+    "exit": 0.24841,
+    "pnl": 0.04,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2506,
+    "exit": 0.24811,
+    "pnl": -0.99,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2515,
+    "exit": 0.24817,
+    "pnl": -1.32,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25152,
+    "exit": 0.248,
+    "pnl": -1.4,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25244,
+    "exit": 0.24806,
+    "pnl": -1.74,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24841,
+    "exit": 0.24884,
+    "pnl": 0.17,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24811,
+    "exit": 0.2487,
+    "pnl": 0.24,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24817,
+    "exit": 0.24998,
+    "pnl": 0.73,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.248,
+    "exit": 0.24996,
+    "pnl": 0.79,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24806,
+    "exit": 0.24906,
+    "pnl": 0.4,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24884,
+    "exit": 0.25176,
+    "pnl": 1.17,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2487,
+    "exit": 0.24894,
+    "pnl": 0.1,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24998,
+    "exit": 0.24649,
+    "pnl": -1.4,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24996,
+    "exit": 0.24825,
+    "pnl": -0.68,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24906,
+    "exit": 0.25225,
+    "pnl": 1.28,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25176,
+    "exit": 0.25036,
+    "pnl": -0.56,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24894,
+    "exit": 0.25158,
+    "pnl": 1.06,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24649,
+    "exit": 0.25173,
+    "pnl": 2.13,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24825,
+    "exit": 0.2523,
+    "pnl": 1.63,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25225,
+    "exit": 0.24954,
+    "pnl": -1.07,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25036,
+    "exit": 0.24412,
+    "pnl": -2.49,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25158,
+    "exit": 0.24212,
+    "pnl": -3.76,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.25173,
+    "exit": 0.24365,
+    "pnl": -3.21,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2523,
+    "exit": 0.23776,
+    "pnl": -5.76,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24954,
+    "exit": 0.23802,
+    "pnl": -4.62,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24412,
+    "exit": 0.24176,
+    "pnl": -0.97,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24212,
+    "exit": 0.24389,
+    "pnl": 0.73,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24365,
+    "exit": 0.24567,
+    "pnl": 0.83,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23776,
+    "exit": 0.24506,
+    "pnl": 3.07,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23802,
+    "exit": 0.24503,
+    "pnl": 2.95,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24176,
+    "exit": 0.2455,
+    "pnl": 1.55,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24389,
+    "exit": 0.24289,
+    "pnl": -0.41,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24567,
+    "exit": 0.24265,
+    "pnl": -1.23,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24506,
+    "exit": 0.24204,
+    "pnl": -1.23,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24503,
+    "exit": 0.24054,
+    "pnl": -1.83,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2455,
+    "exit": 0.24453,
+    "pnl": -0.4,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24289,
+    "exit": 0.24452,
+    "pnl": 0.67,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24265,
+    "exit": 0.24594,
+    "pnl": 1.36,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24204,
+    "exit": 0.24499,
+    "pnl": 1.22,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24054,
+    "exit": 0.24351,
+    "pnl": 1.23,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24453,
+    "exit": 0.24064,
+    "pnl": -1.59,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24452,
+    "exit": 0.24074,
+    "pnl": -1.55,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24594,
+    "exit": 0.24444,
+    "pnl": -0.61,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24499,
+    "exit": 0.24241,
+    "pnl": -1.05,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24351,
+    "exit": 0.23987,
+    "pnl": -1.49,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24064,
+    "exit": 0.23976,
+    "pnl": -0.37,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24074,
+    "exit": 0.23985,
+    "pnl": -0.37,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24444,
+    "exit": 0.2396,
+    "pnl": -1.98,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24241,
+    "exit": 0.23926,
+    "pnl": -1.3,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23987,
+    "exit": 0.24058,
+    "pnl": 0.3,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23976,
+    "exit": 0.24039,
+    "pnl": 0.26,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23985,
+    "exit": 0.23669,
+    "pnl": -1.32,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2396,
+    "exit": 0.23169,
+    "pnl": -3.3,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23926,
+    "exit": 0.2309,
+    "pnl": -3.49,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24058,
+    "exit": 0.22984,
+    "pnl": -4.46,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.24039,
+    "exit": 0.23235,
+    "pnl": -3.34,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23669,
+    "exit": 0.2343,
+    "pnl": -1.01,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23169,
+    "exit": 0.23433,
+    "pnl": 1.14,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2309,
+    "exit": 0.233,
+    "pnl": 0.91,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.22984,
+    "exit": 0.23449,
+    "pnl": 2.02,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23235,
+    "exit": 0.23288,
+    "pnl": 0.23,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2343,
+    "exit": 0.23515,
+    "pnl": 0.36,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23433,
+    "exit": 0.23261,
+    "pnl": -0.73,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.233,
+    "exit": 0.23286,
+    "pnl": -0.06,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23449,
+    "exit": 0.23619,
+    "pnl": 0.72,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23288,
+    "exit": 0.23472,
+    "pnl": 0.79,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23515,
+    "exit": 0.23501,
+    "pnl": -0.06,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23261,
+    "exit": 0.23621,
+    "pnl": 1.55,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23286,
+    "exit": 0.23695,
+    "pnl": 1.76,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23619,
+    "exit": 0.23563,
+    "pnl": -0.24,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23472,
+    "exit": 0.23777,
+    "pnl": 1.3,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23501,
+    "exit": 0.23632,
+    "pnl": 0.56,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23621,
+    "exit": 0.23677,
+    "pnl": 0.24,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23695,
+    "exit": 0.234,
+    "pnl": -1.24,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23563,
+    "exit": 0.2326,
+    "pnl": -1.29,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23777,
+    "exit": 0.2351,
+    "pnl": -1.12,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23632,
+    "exit": 0.23663,
+    "pnl": 0.13,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23677,
+    "exit": 0.2307,
+    "pnl": -2.56,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.234,
+    "exit": 0.22987,
+    "pnl": -1.76,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2326,
+    "exit": 0.22666,
+    "pnl": -2.55,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2351,
+    "exit": 0.23116,
+    "pnl": -1.68,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23663,
+    "exit": 0.23043,
+    "pnl": -2.62,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2307,
+    "exit": 0.22725,
+    "pnl": -1.5,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.22987,
+    "exit": 0.22395,
+    "pnl": -2.58,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.22666,
+    "exit": 0.22301,
+    "pnl": -1.61,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23116,
+    "exit": 0.21518,
+    "pnl": -6.91,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.23043,
+    "exit": 0.2155,
+    "pnl": -6.48,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.22725,
+    "exit": 0.21203,
+    "pnl": -6.7,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.22395,
+    "exit": 0.20892,
+    "pnl": -6.71,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.22301,
+    "exit": 0.21683,
+    "pnl": -2.77,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.21518,
+    "exit": 0.21601,
+    "pnl": 0.39,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.2155,
+    "exit": 0.21177,
+    "pnl": -1.73,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.21203,
+    "exit": 0.20497,
+    "pnl": -3.33,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.20892,
+    "exit": 0.20019,
+    "pnl": -4.18,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.21683,
+    "exit": 0.19966,
+    "pnl": -7.92,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.21601,
+    "exit": 0.19473,
+    "pnl": -9.85,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.21177,
+    "exit": 0.18987,
+    "pnl": -10.34,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.20497,
+    "exit": 0.18933,
+    "pnl": -7.63,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.20019,
+    "exit": 0.18632,
+    "pnl": -6.93,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.19966,
+    "exit": 0.17978,
+    "pnl": -9.96,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.19473,
+    "exit": 0.15841,
+    "pnl": -18.65,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.18987,
+    "exit": 0.16327,
+    "pnl": -14.01,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.18933,
+    "exit": 0.16222,
+    "pnl": -14.32,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.18632,
+    "exit": 0.15698,
+    "pnl": -15.75,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.17978,
+    "exit": 0.16078,
+    "pnl": -10.57,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.15841,
+    "exit": 0.15646,
+    "pnl": -1.23,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.16327,
+    "exit": 0.15512,
+    "pnl": -4.99,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.16222,
+    "exit": 0.15722,
+    "pnl": -3.08,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.15698,
+    "exit": 0.15621,
+    "pnl": -0.49,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.16078,
+    "exit": 0.15847,
+    "pnl": -1.44,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.15646,
+    "exit": 0.15685,
+    "pnl": 0.25,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.15512,
+    "exit": 0.1572,
+    "pnl": 1.34,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.15722,
+    "exit": 0.1614,
+    "pnl": 2.66,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.15621,
+    "exit": 0.16231,
+    "pnl": 3.9,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.15847,
+    "exit": 0.16466,
+    "pnl": 3.91,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.15685,
+    "exit": 0.16177,
+    "pnl": 3.14,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.1572,
+    "exit": 0.15864,
+    "pnl": 0.92,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.1614,
+    "exit": 0.16515,
+    "pnl": 2.32,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.16231,
+    "exit": 0.16397,
+    "pnl": 1.02,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.16466,
+    "exit": 0.16374,
+    "pnl": -0.56,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.16177,
+    "exit": 0.16757,
+    "pnl": 3.59,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.15864,
+    "exit": 0.1692,
+    "pnl": 6.66,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.16515,
+    "exit": 0.17145,
+    "pnl": 3.81,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.16397,
+    "exit": 0.17037,
+    "pnl": 3.9,
+    "regime": "TRENDING",
+    "strategy": "EMA_TREND",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.16374,
+    "exit": 0.16644,
+    "pnl": 1.65,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.16757,
+    "exit": 0.17012,
+    "pnl": 1.52,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": true
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.1692,
+    "exit": 0.16742,
+    "pnl": -1.05,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.17145,
+    "exit": 0.163,
+    "pnl": -4.93,
+    "regime": "VOLATILE",
+    "strategy": "BREAKOUT",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.17037,
+    "exit": 0.16837,
+    "pnl": -1.17,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.16644,
+    "exit": 0.16514,
+    "pnl": -0.78,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  },
+  {
+    "symbol": "ADAUSD",
+    "entry": 0.17012,
+    "exit": 0.16655,
+    "pnl": -2.1,
+    "regime": "RANGING",
+    "strategy": "MEAN_REVERSION",
+    "success": false
+  }
+]

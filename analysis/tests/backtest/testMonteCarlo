@@ -1,0 +1,37 @@
+import fs from "fs";
+
+import {
+    monteCarloAnalyze
+}
+from "./monteCarloAnalyzer.js";
+
+const trades =
+JSON.parse(
+
+    fs.readFileSync(
+
+        "./trade_memory_v2.json",
+
+        "utf8"
+    )
+);
+
+const result =
+    monteCarloAnalyze(
+
+        trades,
+
+        1000
+    );
+
+console.log("");
+
+console.log(
+"MONTE CARLO ANALYSIS"
+);
+
+console.log(
+    result
+);
+
+console.log("");

@@ -1,0 +1,1682 @@
+[
+  {
+    "entry": 75883,
+    "exit": 76040,
+    "grossPnL": 0.21,
+    "netPnL": 0.05,
+    "success": true
+  },
+  {
+    "entry": 75531,
+    "exit": 76452,
+    "grossPnL": 1.22,
+    "netPnL": 0.97,
+    "success": true
+  },
+  {
+    "entry": 75745,
+    "exit": 76388,
+    "grossPnL": 0.85,
+    "netPnL": 0.69,
+    "success": true
+  },
+  {
+    "entry": 75918,
+    "exit": 76310,
+    "grossPnL": 0.52,
+    "netPnL": 0.28,
+    "success": true
+  },
+  {
+    "entry": 76103,
+    "exit": 77098,
+    "grossPnL": 1.31,
+    "netPnL": 0.97,
+    "success": true
+  },
+  {
+    "entry": 76040,
+    "exit": 77111,
+    "grossPnL": 1.41,
+    "netPnL": 1.18,
+    "success": true
+  },
+  {
+    "entry": 76452,
+    "exit": 77452,
+    "grossPnL": 1.31,
+    "netPnL": 1.13,
+    "success": true
+  },
+  {
+    "entry": 76388,
+    "exit": 78453,
+    "grossPnL": 2.7,
+    "netPnL": 2.38,
+    "success": true
+  },
+  {
+    "entry": 76310,
+    "exit": 78365,
+    "grossPnL": 2.69,
+    "netPnL": 2.43,
+    "success": true
+  },
+  {
+    "entry": 77098,
+    "exit": 78232,
+    "grossPnL": 1.47,
+    "netPnL": 1.17,
+    "success": true
+  },
+  {
+    "entry": 77111,
+    "exit": 78416,
+    "grossPnL": 1.69,
+    "netPnL": 1.43,
+    "success": true
+  },
+  {
+    "entry": 77452,
+    "exit": 78212,
+    "grossPnL": 0.98,
+    "netPnL": 0.67,
+    "success": true
+  },
+  {
+    "entry": 78453,
+    "exit": 78138,
+    "grossPnL": -0.4,
+    "netPnL": -0.74,
+    "success": false
+  },
+  {
+    "entry": 78365,
+    "exit": 78484,
+    "grossPnL": 0.15,
+    "netPnL": 0,
+    "success": false
+  },
+  {
+    "entry": 78232,
+    "exit": 78466,
+    "grossPnL": 0.3,
+    "netPnL": 0.1,
+    "success": true
+  },
+  {
+    "entry": 78416,
+    "exit": 78690,
+    "grossPnL": 0.35,
+    "netPnL": 0.04,
+    "success": true
+  },
+  {
+    "entry": 78212,
+    "exit": 78204,
+    "grossPnL": -0.01,
+    "netPnL": -0.24,
+    "success": false
+  },
+  {
+    "entry": 78138,
+    "exit": 78364,
+    "grossPnL": 0.29,
+    "netPnL": -0.06,
+    "success": false
+  },
+  {
+    "entry": 78484,
+    "exit": 78653,
+    "grossPnL": 0.22,
+    "netPnL": -0.12,
+    "success": false
+  },
+  {
+    "entry": 78466,
+    "exit": 78658,
+    "grossPnL": 0.24,
+    "netPnL": -0.1,
+    "success": false
+  },
+  {
+    "entry": 78690,
+    "exit": 78767,
+    "grossPnL": 0.1,
+    "netPnL": -0.1,
+    "success": false
+  },
+  {
+    "entry": 78204,
+    "exit": 78565,
+    "grossPnL": 0.46,
+    "netPnL": 0.23,
+    "success": true
+  },
+  {
+    "entry": 78364,
+    "exit": 80315,
+    "grossPnL": 2.49,
+    "netPnL": 2.25,
+    "success": true
+  },
+  {
+    "entry": 78653,
+    "exit": 79684,
+    "grossPnL": 1.31,
+    "netPnL": 1.04,
+    "success": true
+  },
+  {
+    "entry": 78658,
+    "exit": 78784,
+    "grossPnL": 0.16,
+    "netPnL": -0.08,
+    "success": false
+  },
+  {
+    "entry": 78767,
+    "exit": 80008,
+    "grossPnL": 1.58,
+    "netPnL": 1.3,
+    "success": true
+  },
+  {
+    "entry": 78565,
+    "exit": 80039,
+    "grossPnL": 1.88,
+    "netPnL": 1.69,
+    "success": true
+  },
+  {
+    "entry": 80315,
+    "exit": 79844,
+    "grossPnL": -0.59,
+    "netPnL": -0.89,
+    "success": false
+  },
+  {
+    "entry": 79684,
+    "exit": 80882,
+    "grossPnL": 1.5,
+    "netPnL": 1.23,
+    "success": true
+  },
+  {
+    "entry": 78784,
+    "exit": 80861,
+    "grossPnL": 2.64,
+    "netPnL": 2.31,
+    "success": true
+  },
+  {
+    "entry": 80008,
+    "exit": 81004,
+    "grossPnL": 1.24,
+    "netPnL": 1.01,
+    "success": true
+  },
+  {
+    "entry": 80039,
+    "exit": 81551,
+    "grossPnL": 1.89,
+    "netPnL": 1.64,
+    "success": true
+  },
+  {
+    "entry": 79844,
+    "exit": 81598,
+    "grossPnL": 2.2,
+    "netPnL": 1.87,
+    "success": true
+  },
+  {
+    "entry": 80882,
+    "exit": 80913,
+    "grossPnL": 0.04,
+    "netPnL": -0.3,
+    "success": false
+  },
+  {
+    "entry": 80861,
+    "exit": 81566,
+    "grossPnL": 0.87,
+    "netPnL": 0.59,
+    "success": true
+  },
+  {
+    "entry": 81004,
+    "exit": 81365,
+    "grossPnL": 0.45,
+    "netPnL": 0.18,
+    "success": true
+  },
+  {
+    "entry": 81551,
+    "exit": 82515,
+    "grossPnL": 1.18,
+    "netPnL": 0.88,
+    "success": true
+  },
+  {
+    "entry": 81598,
+    "exit": 81703,
+    "grossPnL": 0.13,
+    "netPnL": -0.12,
+    "success": false
+  },
+  {
+    "entry": 80913,
+    "exit": 81466,
+    "grossPnL": 0.68,
+    "netPnL": 0.48,
+    "success": true
+  },
+  {
+    "entry": 81566,
+    "exit": 81447,
+    "grossPnL": -0.15,
+    "netPnL": -0.39,
+    "success": false
+  },
+  {
+    "entry": 81365,
+    "exit": 80842,
+    "grossPnL": -0.64,
+    "netPnL": -0.96,
+    "success": false
+  },
+  {
+    "entry": 82515,
+    "exit": 81528,
+    "grossPnL": -1.2,
+    "netPnL": -1.39,
+    "success": false
+  },
+  {
+    "entry": 81703,
+    "exit": 80859,
+    "grossPnL": -1.03,
+    "netPnL": -1.37,
+    "success": false
+  },
+  {
+    "entry": 81466,
+    "exit": 79877,
+    "grossPnL": -1.95,
+    "netPnL": -2.26,
+    "success": false
+  },
+  {
+    "entry": 81447,
+    "exit": 80094,
+    "grossPnL": -1.66,
+    "netPnL": -1.86,
+    "success": false
+  },
+  {
+    "entry": 80842,
+    "exit": 80017,
+    "grossPnL": -1.02,
+    "netPnL": -1.26,
+    "success": false
+  },
+  {
+    "entry": 81528,
+    "exit": 79568,
+    "grossPnL": -2.4,
+    "netPnL": -2.73,
+    "success": false
+  },
+  {
+    "entry": 80859,
+    "exit": 79679,
+    "grossPnL": -1.46,
+    "netPnL": -1.77,
+    "success": false
+  },
+  {
+    "entry": 79877,
+    "exit": 80236,
+    "grossPnL": 0.45,
+    "netPnL": 0.13,
+    "success": true
+  },
+  {
+    "entry": 80094,
+    "exit": 80124,
+    "grossPnL": 0.04,
+    "netPnL": -0.29,
+    "success": false
+  },
+  {
+    "entry": 80017,
+    "exit": 80149,
+    "grossPnL": 0.16,
+    "netPnL": -0.09,
+    "success": false
+  },
+  {
+    "entry": 79568,
+    "exit": 80199,
+    "grossPnL": 0.79,
+    "netPnL": 0.45,
+    "success": true
+  },
+  {
+    "entry": 79679,
+    "exit": 80391,
+    "grossPnL": 0.89,
+    "netPnL": 0.58,
+    "success": true
+  },
+  {
+    "entry": 80236,
+    "exit": 80227,
+    "grossPnL": -0.01,
+    "netPnL": -0.24,
+    "success": false
+  },
+  {
+    "entry": 80124,
+    "exit": 80339,
+    "grossPnL": 0.27,
+    "netPnL": 0.12,
+    "success": true
+  },
+  {
+    "entry": 80149,
+    "exit": 80523,
+    "grossPnL": 0.47,
+    "netPnL": 0.22,
+    "success": true
+  },
+  {
+    "entry": 80199,
+    "exit": 80929,
+    "grossPnL": 0.91,
+    "netPnL": 0.74,
+    "success": true
+  },
+  {
+    "entry": 80391,
+    "exit": 80665,
+    "grossPnL": 0.34,
+    "netPnL": 0.12,
+    "success": true
+  },
+  {
+    "entry": 80227,
+    "exit": 80768,
+    "grossPnL": 0.67,
+    "netPnL": 0.43,
+    "success": true
+  },
+  {
+    "entry": 80339,
+    "exit": 80739,
+    "grossPnL": 0.5,
+    "netPnL": 0.21,
+    "success": true
+  },
+  {
+    "entry": 80523,
+    "exit": 80841,
+    "grossPnL": 0.39,
+    "netPnL": 0.11,
+    "success": true
+  },
+  {
+    "entry": 80929,
+    "exit": 81411,
+    "grossPnL": 0.6,
+    "netPnL": 0.34,
+    "success": true
+  },
+  {
+    "entry": 80665,
+    "exit": 81416,
+    "grossPnL": 0.93,
+    "netPnL": 0.68,
+    "success": true
+  },
+  {
+    "entry": 80768,
+    "exit": 82193,
+    "grossPnL": 1.76,
+    "netPnL": 1.57,
+    "success": true
+  },
+  {
+    "entry": 80739,
+    "exit": 80718,
+    "grossPnL": -0.03,
+    "netPnL": -0.3,
+    "success": false
+  },
+  {
+    "entry": 80841,
+    "exit": 80723,
+    "grossPnL": -0.15,
+    "netPnL": -0.41,
+    "success": false
+  },
+  {
+    "entry": 81411,
+    "exit": 81179,
+    "grossPnL": -0.28,
+    "netPnL": -0.57,
+    "success": false
+  },
+  {
+    "entry": 81416,
+    "exit": 81421,
+    "grossPnL": 0.01,
+    "netPnL": -0.24,
+    "success": false
+  },
+  {
+    "entry": 82193,
+    "exit": 81944,
+    "grossPnL": -0.3,
+    "netPnL": -0.63,
+    "success": false
+  },
+  {
+    "entry": 80718,
+    "exit": 81736,
+    "grossPnL": 1.26,
+    "netPnL": 1.01,
+    "success": true
+  },
+  {
+    "entry": 80723,
+    "exit": 81024,
+    "grossPnL": 0.37,
+    "netPnL": 0.07,
+    "success": true
+  },
+  {
+    "entry": 81179,
+    "exit": 80849,
+    "grossPnL": -0.41,
+    "netPnL": -0.68,
+    "success": false
+  },
+  {
+    "entry": 81421,
+    "exit": 80759,
+    "grossPnL": -0.81,
+    "netPnL": -1.08,
+    "success": false
+  },
+  {
+    "entry": 81944,
+    "exit": 80319,
+    "grossPnL": -1.98,
+    "netPnL": -2.28,
+    "success": false
+  },
+  {
+    "entry": 81736,
+    "exit": 80813,
+    "grossPnL": -1.13,
+    "netPnL": -1.45,
+    "success": false
+  },
+  {
+    "entry": 81024,
+    "exit": 80491,
+    "grossPnL": -0.66,
+    "netPnL": -1,
+    "success": false
+  },
+  {
+    "entry": 80849,
+    "exit": 81240,
+    "grossPnL": 0.48,
+    "netPnL": 0.3,
+    "success": true
+  },
+  {
+    "entry": 80759,
+    "exit": 81002,
+    "grossPnL": 0.3,
+    "netPnL": 0,
+    "success": false
+  },
+  {
+    "entry": 80319,
+    "exit": 80499,
+    "grossPnL": 0.22,
+    "netPnL": -0.05,
+    "success": false
+  },
+  {
+    "entry": 80813,
+    "exit": 78788,
+    "grossPnL": -2.51,
+    "netPnL": -2.66,
+    "success": false
+  },
+  {
+    "entry": 80491,
+    "exit": 79614,
+    "grossPnL": -1.09,
+    "netPnL": -1.27,
+    "success": false
+  },
+  {
+    "entry": 81240,
+    "exit": 79284,
+    "grossPnL": -2.41,
+    "netPnL": -2.73,
+    "success": false
+  },
+  {
+    "entry": 81002,
+    "exit": 79013,
+    "grossPnL": -2.46,
+    "netPnL": -2.71,
+    "success": false
+  },
+  {
+    "entry": 80499,
+    "exit": 79725,
+    "grossPnL": -0.96,
+    "netPnL": -1.29,
+    "success": false
+  },
+  {
+    "entry": 78788,
+    "exit": 79229,
+    "grossPnL": 0.56,
+    "netPnL": 0.33,
+    "success": true
+  },
+  {
+    "entry": 79614,
+    "exit": 81312,
+    "grossPnL": 2.13,
+    "netPnL": 1.84,
+    "success": true
+  },
+  {
+    "entry": 79284,
+    "exit": 81443,
+    "grossPnL": 2.72,
+    "netPnL": 2.45,
+    "success": true
+  },
+  {
+    "entry": 79013,
+    "exit": 81075,
+    "grossPnL": 2.61,
+    "netPnL": 2.33,
+    "success": true
+  },
+  {
+    "entry": 79725,
+    "exit": 81068,
+    "grossPnL": 1.68,
+    "netPnL": 1.38,
+    "success": true
+  },
+  {
+    "entry": 79229,
+    "exit": 80813,
+    "grossPnL": 2,
+    "netPnL": 1.75,
+    "success": true
+  },
+  {
+    "entry": 81312,
+    "exit": 80619,
+    "grossPnL": -0.85,
+    "netPnL": -1.06,
+    "success": false
+  },
+  {
+    "entry": 81443,
+    "exit": 79126,
+    "grossPnL": -2.84,
+    "netPnL": -3.07,
+    "success": false
+  },
+  {
+    "entry": 81075,
+    "exit": 79102,
+    "grossPnL": -2.43,
+    "netPnL": -2.65,
+    "success": false
+  },
+  {
+    "entry": 81068,
+    "exit": 79062,
+    "grossPnL": -2.47,
+    "netPnL": -2.72,
+    "success": false
+  },
+  {
+    "entry": 80813,
+    "exit": 79056,
+    "grossPnL": -2.17,
+    "netPnL": -2.52,
+    "success": false
+  },
+  {
+    "entry": 80619,
+    "exit": 78355,
+    "grossPnL": -2.81,
+    "netPnL": -3.15,
+    "success": false
+  },
+  {
+    "entry": 79126,
+    "exit": 78063,
+    "grossPnL": -1.34,
+    "netPnL": -1.54,
+    "success": false
+  },
+  {
+    "entry": 79102,
+    "exit": 78199,
+    "grossPnL": -1.14,
+    "netPnL": -1.34,
+    "success": false
+  },
+  {
+    "entry": 79062,
+    "exit": 78233,
+    "grossPnL": -1.05,
+    "netPnL": -1.34,
+    "success": false
+  },
+  {
+    "entry": 79056,
+    "exit": 78118,
+    "grossPnL": -1.19,
+    "netPnL": -1.5,
+    "success": false
+  },
+  {
+    "entry": 78355,
+    "exit": 77996,
+    "grossPnL": -0.46,
+    "netPnL": -0.7,
+    "success": false
+  },
+  {
+    "entry": 78063,
+    "exit": 78151,
+    "grossPnL": 0.11,
+    "netPnL": -0.21,
+    "success": false
+  },
+  {
+    "entry": 78199,
+    "exit": 78395,
+    "grossPnL": 0.25,
+    "netPnL": 0.01,
+    "success": true
+  },
+  {
+    "entry": 78233,
+    "exit": 78022,
+    "grossPnL": -0.27,
+    "netPnL": -0.44,
+    "success": false
+  },
+  {
+    "entry": 78118,
+    "exit": 78387,
+    "grossPnL": 0.34,
+    "netPnL": 0,
+    "success": false
+  },
+  {
+    "entry": 77996,
+    "exit": 77412,
+    "grossPnL": -0.75,
+    "netPnL": -0.94,
+    "success": false
+  },
+  {
+    "entry": 78151,
+    "exit": 76887,
+    "grossPnL": -1.62,
+    "netPnL": -1.93,
+    "success": false
+  },
+  {
+    "entry": 78395,
+    "exit": 77025,
+    "grossPnL": -1.75,
+    "netPnL": -1.99,
+    "success": false
+  },
+  {
+    "entry": 78022,
+    "exit": 77246,
+    "grossPnL": -0.99,
+    "netPnL": -1.15,
+    "success": false
+  },
+  {
+    "entry": 78387,
+    "exit": 76331,
+    "grossPnL": -2.62,
+    "netPnL": -2.9,
+    "success": false
+  },
+  {
+    "entry": 77412,
+    "exit": 76846,
+    "grossPnL": -0.73,
+    "netPnL": -1.05,
+    "success": false
+  },
+  {
+    "entry": 76887,
+    "exit": 76949,
+    "grossPnL": 0.08,
+    "netPnL": -0.22,
+    "success": false
+  },
+  {
+    "entry": 77025,
+    "exit": 76711,
+    "grossPnL": -0.41,
+    "netPnL": -0.62,
+    "success": false
+  },
+  {
+    "entry": 77246,
+    "exit": 77170,
+    "grossPnL": -0.1,
+    "netPnL": -0.27,
+    "success": false
+  },
+  {
+    "entry": 76331,
+    "exit": 76669,
+    "grossPnL": 0.44,
+    "netPnL": 0.12,
+    "success": true
+  },
+  {
+    "entry": 76846,
+    "exit": 76438,
+    "grossPnL": -0.53,
+    "netPnL": -0.76,
+    "success": false
+  },
+  {
+    "entry": 76949,
+    "exit": 76741,
+    "grossPnL": -0.27,
+    "netPnL": -0.49,
+    "success": false
+  },
+  {
+    "entry": 76711,
+    "exit": 76757,
+    "grossPnL": 0.06,
+    "netPnL": -0.2,
+    "success": false
+  },
+  {
+    "entry": 77170,
+    "exit": 76654,
+    "grossPnL": -0.67,
+    "netPnL": -0.93,
+    "success": false
+  },
+  {
+    "entry": 76669,
+    "exit": 77190,
+    "grossPnL": 0.68,
+    "netPnL": 0.43,
+    "success": true
+  },
+  {
+    "entry": 76438,
+    "exit": 77331.01,
+    "grossPnL": 1.17,
+    "netPnL": 0.87,
+    "success": true
+  },
+  {
+    "entry": 76741,
+    "exit": 77377.99,
+    "grossPnL": 0.83,
+    "netPnL": 0.58,
+    "success": true
+  },
+  {
+    "entry": 76757,
+    "exit": 77604.58,
+    "grossPnL": 1.1,
+    "netPnL": 0.78,
+    "success": true
+  },
+  {
+    "entry": 76654,
+    "exit": 77470.5,
+    "grossPnL": 1.07,
+    "netPnL": 0.75,
+    "success": true
+  },
+  {
+    "entry": 77190,
+    "exit": 78008,
+    "grossPnL": 1.06,
+    "netPnL": 0.79,
+    "success": true
+  },
+  {
+    "entry": 77331.01,
+    "exit": 77812,
+    "grossPnL": 0.62,
+    "netPnL": 0.36,
+    "success": true
+  },
+  {
+    "entry": 77377.99,
+    "exit": 77116.98,
+    "grossPnL": -0.34,
+    "netPnL": -0.59,
+    "success": false
+  },
+  {
+    "entry": 77604.58,
+    "exit": 77181.01,
+    "grossPnL": -0.55,
+    "netPnL": -0.83,
+    "success": false
+  },
+  {
+    "entry": 77470.5,
+    "exit": 77629,
+    "grossPnL": 0.2,
+    "netPnL": -0.13,
+    "success": false
+  },
+  {
+    "entry": 78008,
+    "exit": 77554,
+    "grossPnL": -0.58,
+    "netPnL": -0.88,
+    "success": false
+  },
+  {
+    "entry": 77812,
+    "exit": 77695,
+    "grossPnL": -0.15,
+    "netPnL": -0.37,
+    "success": false
+  },
+  {
+    "entry": 77116.98,
+    "exit": 77320.01,
+    "grossPnL": 0.26,
+    "netPnL": 0.04,
+    "success": true
+  },
+  {
+    "entry": 77181.01,
+    "exit": 77342.72,
+    "grossPnL": 0.21,
+    "netPnL": -0.04,
+    "success": false
+  },
+  {
+    "entry": 77629,
+    "exit": 76713.02,
+    "grossPnL": -1.18,
+    "netPnL": -1.53,
+    "success": false
+  },
+  {
+    "entry": 77554,
+    "exit": 75760,
+    "grossPnL": -2.31,
+    "netPnL": -2.65,
+    "success": false
+  },
+  {
+    "entry": 77695,
+    "exit": 75451.01,
+    "grossPnL": -2.89,
+    "netPnL": -3.09,
+    "success": false
+  },
+  {
+    "entry": 77320.01,
+    "exit": 75546,
+    "grossPnL": -2.29,
+    "netPnL": -2.59,
+    "success": false
+  },
+  {
+    "entry": 77342.72,
+    "exit": 74522,
+    "grossPnL": -3.65,
+    "netPnL": -3.93,
+    "success": false
+  },
+  {
+    "entry": 76713.02,
+    "exit": 74714.01,
+    "grossPnL": -2.61,
+    "netPnL": -2.77,
+    "success": false
+  },
+  {
+    "entry": 75760,
+    "exit": 75429.99,
+    "grossPnL": -0.44,
+    "netPnL": -0.76,
+    "success": false
+  },
+  {
+    "entry": 75451.01,
+    "exit": 75892,
+    "grossPnL": 0.58,
+    "netPnL": 0.29,
+    "success": true
+  },
+  {
+    "entry": 75546,
+    "exit": 76655.99,
+    "grossPnL": 1.47,
+    "netPnL": 1.14,
+    "success": true
+  },
+  {
+    "entry": 74522,
+    "exit": 76653,
+    "grossPnL": 2.86,
+    "netPnL": 2.68,
+    "success": true
+  },
+  {
+    "entry": 74714.01,
+    "exit": 76708.07,
+    "grossPnL": 2.67,
+    "netPnL": 2.34,
+    "success": true
+  },
+  {
+    "entry": 75429.99,
+    "exit": 77213.01,
+    "grossPnL": 2.36,
+    "netPnL": 2.11,
+    "success": true
+  },
+  {
+    "entry": 75892,
+    "exit": 76279,
+    "grossPnL": 0.51,
+    "netPnL": 0.23,
+    "success": true
+  },
+  {
+    "entry": 76655.99,
+    "exit": 76668,
+    "grossPnL": 0.02,
+    "netPnL": -0.15,
+    "success": false
+  },
+  {
+    "entry": 76653,
+    "exit": 76974.88,
+    "grossPnL": 0.42,
+    "netPnL": 0.22,
+    "success": true
+  },
+  {
+    "entry": 76708.07,
+    "exit": 76938.01,
+    "grossPnL": 0.3,
+    "netPnL": 0,
+    "success": true
+  },
+  {
+    "entry": 77213.01,
+    "exit": 77312.99,
+    "grossPnL": 0.13,
+    "netPnL": -0.21,
+    "success": false
+  },
+  {
+    "entry": 76279,
+    "exit": 77281,
+    "grossPnL": 1.31,
+    "netPnL": 1.16,
+    "success": true
+  },
+  {
+    "entry": 76668,
+    "exit": 77555.01,
+    "grossPnL": 1.16,
+    "netPnL": 1,
+    "success": true
+  },
+  {
+    "entry": 76974.88,
+    "exit": 77391,
+    "grossPnL": 0.54,
+    "netPnL": 0.21,
+    "success": true
+  },
+  {
+    "entry": 76938.01,
+    "exit": 77254.92,
+    "grossPnL": 0.41,
+    "netPnL": 0.2,
+    "success": true
+  },
+  {
+    "entry": 77312.99,
+    "exit": 76571.21,
+    "grossPnL": -0.96,
+    "netPnL": -1.23,
+    "success": false
+  },
+  {
+    "entry": 77281,
+    "exit": 76633.99,
+    "grossPnL": -0.84,
+    "netPnL": -1.07,
+    "success": false
+  },
+  {
+    "entry": 77555.01,
+    "exit": 77109,
+    "grossPnL": -0.58,
+    "netPnL": -0.88,
+    "success": false
+  },
+  {
+    "entry": 77391,
+    "exit": 76418.99,
+    "grossPnL": -1.26,
+    "netPnL": -1.6,
+    "success": false
+  },
+  {
+    "entry": 77254.92,
+    "exit": 75914,
+    "grossPnL": -1.74,
+    "netPnL": -2.02,
+    "success": false
+  },
+  {
+    "entry": 76571.21,
+    "exit": 75820.94,
+    "grossPnL": -0.98,
+    "netPnL": -1.25,
+    "success": false
+  },
+  {
+    "entry": 76633.99,
+    "exit": 75546,
+    "grossPnL": -1.42,
+    "netPnL": -1.63,
+    "success": false
+  },
+  {
+    "entry": 77109,
+    "exit": 75848.2,
+    "grossPnL": -1.64,
+    "netPnL": -1.92,
+    "success": false
+  },
+  {
+    "entry": 76418.99,
+    "exit": 75644.58,
+    "grossPnL": -1.01,
+    "netPnL": -1.29,
+    "success": false
+  },
+  {
+    "entry": 75914,
+    "exit": 75190.02,
+    "grossPnL": -0.95,
+    "netPnL": -1.22,
+    "success": false
+  },
+  {
+    "entry": 75820.94,
+    "exit": 74918,
+    "grossPnL": -1.19,
+    "netPnL": -1.45,
+    "success": false
+  },
+  {
+    "entry": 75546,
+    "exit": 74330.48,
+    "grossPnL": -1.61,
+    "netPnL": -1.91,
+    "success": false
+  },
+  {
+    "entry": 75848.2,
+    "exit": 73126.41,
+    "grossPnL": -3.59,
+    "netPnL": -3.91,
+    "success": false
+  },
+  {
+    "entry": 75644.58,
+    "exit": 73362.99,
+    "grossPnL": -3.02,
+    "netPnL": -3.31,
+    "success": false
+  },
+  {
+    "entry": 75190.02,
+    "exit": 73381.97,
+    "grossPnL": -2.4,
+    "netPnL": -2.57,
+    "success": false
+  },
+  {
+    "entry": 74918,
+    "exit": 72782.02,
+    "grossPnL": -2.85,
+    "netPnL": -3.03,
+    "success": false
+  },
+  {
+    "entry": 74330.48,
+    "exit": 73301,
+    "grossPnL": -1.39,
+    "netPnL": -1.58,
+    "success": false
+  },
+  {
+    "entry": 73126.41,
+    "exit": 73519.16,
+    "grossPnL": 0.54,
+    "netPnL": 0.19,
+    "success": true
+  },
+  {
+    "entry": 73362.99,
+    "exit": 73192.68,
+    "grossPnL": -0.23,
+    "netPnL": -0.49,
+    "success": false
+  },
+  {
+    "entry": 73381.97,
+    "exit": 73414.62,
+    "grossPnL": 0.04,
+    "netPnL": -0.14,
+    "success": false
+  },
+  {
+    "entry": 72782.02,
+    "exit": 73374.75,
+    "grossPnL": 0.81,
+    "netPnL": 0.51,
+    "success": true
+  },
+  {
+    "entry": 73301,
+    "exit": 73697,
+    "grossPnL": 0.54,
+    "netPnL": 0.22,
+    "success": true
+  },
+  {
+    "entry": 73519.16,
+    "exit": 73408.12,
+    "grossPnL": -0.15,
+    "netPnL": -0.4,
+    "success": false
+  },
+  {
+    "entry": 73192.68,
+    "exit": 73373.29,
+    "grossPnL": 0.25,
+    "netPnL": 0.04,
+    "success": true
+  },
+  {
+    "entry": 73414.62,
+    "exit": 73425.11,
+    "grossPnL": 0.01,
+    "netPnL": -0.22,
+    "success": false
+  },
+  {
+    "entry": 73374.75,
+    "exit": 73449.98,
+    "grossPnL": 0.1,
+    "netPnL": -0.07,
+    "success": false
+  },
+  {
+    "entry": 73697,
+    "exit": 73499.16,
+    "grossPnL": -0.27,
+    "netPnL": -0.43,
+    "success": false
+  },
+  {
+    "entry": 73408.12,
+    "exit": 73807.52,
+    "grossPnL": 0.54,
+    "netPnL": 0.28,
+    "success": true
+  },
+  {
+    "entry": 73373.29,
+    "exit": 73905.99,
+    "grossPnL": 0.73,
+    "netPnL": 0.43,
+    "success": true
+  },
+  {
+    "entry": 73425.11,
+    "exit": 73762.15,
+    "grossPnL": 0.46,
+    "netPnL": 0.31,
+    "success": true
+  },
+  {
+    "entry": 73449.98,
+    "exit": 74047.01,
+    "grossPnL": 0.81,
+    "netPnL": 0.54,
+    "success": true
+  },
+  {
+    "entry": 73499.16,
+    "exit": 73759.34,
+    "grossPnL": 0.35,
+    "netPnL": 0.19,
+    "success": true
+  },
+  {
+    "entry": 73807.52,
+    "exit": 73846.56,
+    "grossPnL": 0.05,
+    "netPnL": -0.24,
+    "success": false
+  },
+  {
+    "entry": 73905.99,
+    "exit": 73545.44,
+    "grossPnL": -0.49,
+    "netPnL": -0.74,
+    "success": false
+  },
+  {
+    "entry": 73762.15,
+    "exit": 73458.96,
+    "grossPnL": -0.41,
+    "netPnL": -0.61,
+    "success": false
+  },
+  {
+    "entry": 74047.01,
+    "exit": 73567.99,
+    "grossPnL": -0.65,
+    "netPnL": -0.85,
+    "success": false
+  },
+  {
+    "entry": 73759.34,
+    "exit": 73666.48,
+    "grossPnL": -0.13,
+    "netPnL": -0.35,
+    "success": false
+  },
+  {
+    "entry": 73846.56,
+    "exit": 72712.58,
+    "grossPnL": -1.54,
+    "netPnL": -1.84,
+    "success": false
+  },
+  {
+    "entry": 73545.44,
+    "exit": 72381.24,
+    "grossPnL": -1.58,
+    "netPnL": -1.81,
+    "success": false
+  },
+  {
+    "entry": 73458.96,
+    "exit": 71003.72,
+    "grossPnL": -3.34,
+    "netPnL": -3.52,
+    "success": false
+  },
+  {
+    "entry": 73567.99,
+    "exit": 71510.42,
+    "grossPnL": -2.8,
+    "netPnL": -3.03,
+    "success": false
+  },
+  {
+    "entry": 73666.48,
+    "exit": 71313.86,
+    "grossPnL": -3.19,
+    "netPnL": -3.43,
+    "success": false
+  },
+  {
+    "entry": 72712.58,
+    "exit": 70848.98,
+    "grossPnL": -2.56,
+    "netPnL": -2.85,
+    "success": false
+  },
+  {
+    "entry": 72381.24,
+    "exit": 70023,
+    "grossPnL": -3.26,
+    "netPnL": -3.43,
+    "success": false
+  },
+  {
+    "entry": 71003.72,
+    "exit": 69352.45,
+    "grossPnL": -2.33,
+    "netPnL": -2.51,
+    "success": false
+  },
+  {
+    "entry": 71510.42,
+    "exit": 67176.99,
+    "grossPnL": -6.06,
+    "netPnL": -6.23,
+    "success": false
+  },
+  {
+    "entry": 71313.86,
+    "exit": 67207,
+    "grossPnL": -5.76,
+    "netPnL": -6.07,
+    "success": false
+  },
+  {
+    "entry": 70848.98,
+    "exit": 66668.6,
+    "grossPnL": -5.9,
+    "netPnL": -6.23,
+    "success": false
+  },
+  {
+    "entry": 70023,
+    "exit": 65761,
+    "grossPnL": -6.09,
+    "netPnL": -6.31,
+    "success": false
+  },
+  {
+    "entry": 69352.45,
+    "exit": 67139.63,
+    "grossPnL": -3.19,
+    "netPnL": -3.5,
+    "success": false
+  },
+  {
+    "entry": 67176.99,
+    "exit": 66980.38,
+    "grossPnL": -0.29,
+    "netPnL": -0.52,
+    "success": false
+  },
+  {
+    "entry": 67207,
+    "exit": 65979.71,
+    "grossPnL": -1.83,
+    "netPnL": -2.09,
+    "success": false
+  },
+  {
+    "entry": 66668.6,
+    "exit": 65371.67,
+    "grossPnL": -1.95,
+    "netPnL": -2.2,
+    "success": false
+  },
+  {
+    "entry": 65761,
+    "exit": 64045.64,
+    "grossPnL": -2.61,
+    "netPnL": -2.91,
+    "success": false
+  },
+  {
+    "entry": 67139.63,
+    "exit": 64291.37,
+    "grossPnL": -4.24,
+    "netPnL": -4.42,
+    "success": false
+  },
+  {
+    "entry": 66980.38,
+    "exit": 63532.67,
+    "grossPnL": -5.15,
+    "netPnL": -5.33,
+    "success": false
+  },
+  {
+    "entry": 65979.71,
+    "exit": 62479.4,
+    "grossPnL": -5.31,
+    "netPnL": -5.54,
+    "success": false
+  },
+  {
+    "entry": 65371.67,
+    "exit": 63824.29,
+    "grossPnL": -2.37,
+    "netPnL": -2.61,
+    "success": false
+  },
+  {
+    "entry": 64045.64,
+    "exit": 63546.64,
+    "grossPnL": -0.78,
+    "netPnL": -0.96,
+    "success": false
+  },
+  {
+    "entry": 64291.37,
+    "exit": 63814.8,
+    "grossPnL": -0.74,
+    "netPnL": -1.05,
+    "success": false
+  },
+  {
+    "entry": 63532.67,
+    "exit": 62658.93,
+    "grossPnL": -1.38,
+    "netPnL": -1.54,
+    "success": false
+  },
+  {
+    "entry": 62479.4,
+    "exit": 63056.24,
+    "grossPnL": 0.92,
+    "netPnL": 0.61,
+    "success": true
+  },
+  {
+    "entry": 63824.29,
+    "exit": 61905.2,
+    "grossPnL": -3.01,
+    "netPnL": -3.21,
+    "success": false
+  },
+  {
+    "entry": 63546.64,
+    "exit": 60409.1,
+    "grossPnL": -4.94,
+    "netPnL": -5.2,
+    "success": false
+  },
+  {
+    "entry": 63814.8,
+    "exit": 60282.01,
+    "grossPnL": -5.54,
+    "netPnL": -5.88,
+    "success": false
+  },
+  {
+    "entry": 62658.93,
+    "exit": 61042.14,
+    "grossPnL": -2.58,
+    "netPnL": -2.76,
+    "success": false
+  },
+  {
+    "entry": 63056.24,
+    "exit": 60668,
+    "grossPnL": -3.79,
+    "netPnL": -4.09,
+    "success": false
+  },
+  {
+    "entry": 61905.2,
+    "exit": 60961.83,
+    "grossPnL": -1.52,
+    "netPnL": -1.85,
+    "success": false
+  },
+  {
+    "entry": 60409.1,
+    "exit": 60777.96,
+    "grossPnL": 0.61,
+    "netPnL": 0.29,
+    "success": true
+  },
+  {
+    "entry": 60282.01,
+    "exit": 60749.01,
+    "grossPnL": 0.77,
+    "netPnL": 0.5,
+    "success": true
+  },
+  {
+    "entry": 61042.14,
+    "exit": 60572.96,
+    "grossPnL": -0.77,
+    "netPnL": -1,
+    "success": false
+  },
+  {
+    "entry": 60668,
+    "exit": 60858.64,
+    "grossPnL": 0.31,
+    "netPnL": 0.08,
+    "success": true
+  },
+  {
+    "entry": 60961.83,
+    "exit": 61676.39,
+    "grossPnL": 1.17,
+    "netPnL": 0.89,
+    "success": true
+  },
+  {
+    "entry": 60777.96,
+    "exit": 62374.66,
+    "grossPnL": 2.63,
+    "netPnL": 2.36,
+    "success": true
+  },
+  {
+    "entry": 60749.01,
+    "exit": 62589.68,
+    "grossPnL": 3.03,
+    "netPnL": 2.85,
+    "success": true
+  },
+  {
+    "entry": 60572.96,
+    "exit": 62059.22,
+    "grossPnL": 2.45,
+    "netPnL": 2.16,
+    "success": true
+  },
+  {
+    "entry": 60858.64,
+    "exit": 61299.04,
+    "grossPnL": 0.72,
+    "netPnL": 0.42,
+    "success": true
+  },
+  {
+    "entry": 61676.39,
+    "exit": 63315.72,
+    "grossPnL": 2.66,
+    "netPnL": 2.49,
+    "success": true
+  },
+  {
+    "entry": 62374.66,
+    "exit": 63086,
+    "grossPnL": 1.14,
+    "netPnL": 0.95,
+    "success": true
+  },
+  {
+    "entry": 62589.68,
+    "exit": 63239.99,
+    "grossPnL": 1.04,
+    "netPnL": 0.88,
+    "success": true
+  },
+  {
+    "entry": 62059.22,
+    "exit": 63440.41,
+    "grossPnL": 2.23,
+    "netPnL": 1.97,
+    "success": true
+  },
+  {
+    "entry": 61299.04,
+    "exit": 63740.09,
+    "grossPnL": 3.98,
+    "netPnL": 3.67,
+    "success": true
+  },
+  {
+    "entry": 63315.72,
+    "exit": 63352.59,
+    "grossPnL": 0.06,
+    "netPnL": -0.11,
+    "success": false
+  },
+  {
+    "entry": 63086,
+    "exit": 63061.78,
+    "grossPnL": -0.04,
+    "netPnL": -0.27,
+    "success": false
+  },
+  {
+    "entry": 63239.99,
+    "exit": 62847.71,
+    "grossPnL": -0.62,
+    "netPnL": -0.97,
+    "success": false
+  },
+  {
+    "entry": 63440.41,
+    "exit": 63164.86,
+    "grossPnL": -0.43,
+    "netPnL": -0.74,
+    "success": false
+  }
+]

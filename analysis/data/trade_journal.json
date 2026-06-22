@@ -1,0 +1,64 @@
+[
+    {
+        "id": 1781059103410,
+        "date": "2026-06-10T02:38:23.410Z",
+        "symbol": "BTCUSD",
+        "direction": "BUY",
+        "entry": 60000,
+        "exit": 60500,
+        "pnl": 500,
+        "rr": 2,
+        "result": "WIN"
+    },
+    {
+        "id": 1781059103413,
+        "date": "2026-06-10T02:38:23.413Z",
+        "symbol": "ETHUSD",
+        "direction": "SELL",
+        "entry": 2000,
+        "exit": 2050,
+        "pnl": -50,
+        "rr": -1,
+        "result": "LOSS"
+    },
+    {
+        "id": 1781059339362,
+        "date": "2026-06-10T02:42:19.362Z",
+        "symbol": "BTCUSD",
+        "direction": "BUY",
+        "entry": 60000,
+        "exit": 60600,
+        "pnl": 60,
+        "result": "WIN"
+    },
+    {
+        "id": 1781060583348,
+        "date": "2026-06-10T03:03:03.348Z",
+        "symbol": "BTCUSD",
+        "direction": "BUY",
+        "entry": 100,
+        "exit": 95,
+        "pnl": -5,
+        "result": "LOSS"
+    },
+    {
+        "id": 1781060583353,
+        "date": "2026-06-10T03:03:03.353Z",
+        "symbol": "ETHUSD",
+        "direction": "BUY",
+        "entry": 100,
+        "exit": 110,
+        "pnl": 10,
+        "result": "WIN"
+    },
+    {
+        "id": 1781060583353,
+        "date": "2026-06-10T03:03:03.353Z",
+        "symbol": "SOLUSD",
+        "direction": "SELL",
+        "entry": 100,
+        "exit": 95,
+        "pnl": 5,
+        "result": "WIN"
+    }
+]

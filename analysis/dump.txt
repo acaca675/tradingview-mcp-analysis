@@ -1,0 +1,585 @@
+export function analyzeMarketStructure(bars = []) {
+    if (!Array.isArray(bars) || bars.length < 30) {
+        return {
+            trend: "UNKNOWN",
+            structure: "UNKNOWN",
+            hh: false,
+            hl: false,
+            lh: false,
+            ll: false,
+            bos: false,
+            choch: false,
+            score: 0
+        };
+    }
+
+    const recent = bars.slice(-30);
+
+    const highs = recent.map(bar => Number(bar.high ?? 0));
+    const lows = recent.map(bar => Number(bar.low ?? 0));
+
+    const recentHigh = Math.max(...highs.slice(-10));
+    const previousHigh = Math.max(...highs.slice(0, 20));
+
+    const recentLow = Math.min(...lows.slice(-10));
+    const previousLow = Math.min(...lows.slice(0, 20));
+
+    const hh = recentHigh > previousHigh;
+    const hl = recentLow > previousLow;
+    const lh = recentHigh < previousHigh;
+    const ll = recentLow < previousLow;
+
+    let trend = "RANGING";
+    let structure = "SIDEWAYS";
+    let score = 50;
+
+    if (hh && hl) {
+        trend = "BULLISH";
+        structure = "HH_HL";
+        score = 90;
+    } else if (lh && ll) {
+        trend = "BEARISH";
+        structure = "LH_LL";
+        score = 90;
+    }
+
+    const lastClose = Number(bars[bars.length - 1]?.close ?? 0);
+    const prevClose = Number(bars[bars.length - 2]?.close ?? 0);
+
+    const bos =
+        (trend === "BULLISH" && lastClose > recentHigh) ||
+        (trend === "BEARISH" && lastClose < recentLow);
+
+    const choch =
+        (trend === "BULLISH" && prevClose < recentLow) ||
+        (trend === "BEARISH" && prevClose > recentHigh);
+
+    return {
+        trend,
+        structure,
+        hh,
+        hl,
+        lh,
+        ll,
+        bos,
+        choch,
+        score
+    };
+}
+
+export const analyzeStructure = analyzeMarketStructure;
+export default analyzeMarketStructure;export function analyzeMomentum(closes) {
+
+    if (closes.length < 15) {
+
+        return {
+            state: "UNKNOWN",
+            score: 0,
+            roc: 0
+        };
+    }
+
+    const current =
+        closes[closes.length - 1];
+
+    const previous =
+        closes[closes.length - 11];
+
+    const roc =
+        ((current - previous) /
+            previous) * 100;
+
+    let state = "NEUTRAL";
+    let score = 50;
+
+    if (roc > 5) {
+        state = "STRONG_BULLISH";
+        score = 90;
+    }
+    else if (roc > 2) {
+        state = "BULLISH";
+        score = 75;
+    }
+    else if (roc < -5) {
+        state = "STRONG_BEARISH";
+        score = 90;
+    }
+    else if (roc < -2) {
+        state = "BEARISH";
+        score = 75;
+    }
+
+    return {
+        state,
+        score,
+        roc:
+            Number(
+                roc.toFixed(2)
+            )
+    };
+}export function analyzeVolume(bars) {
+
+    const volumes =
+        bars.map(
+            x => x.volume
+        );
+
+    const current =
+        volumes[
+            volumes.length - 1
+        ];
+
+    const avg =
+        volumes.reduce(
+            (a,b)=>a+b,
+            0
+        ) /
+        volumes.length;
+
+    const ratio =
+        current / avg;
+
+    if (ratio > 2) {
+
+        return {
+
+            state:
+                "EXTREME",
+
+            score: 100
+        };
+    }
+
+    if (ratio > 1.5) {
+
+        return {
+
+            state:
+                "HIGH",
+
+            score: 80
+        };
+    }
+
+    if (ratio > 1) {
+
+        return {
+
+            state:
+                "NORMAL",
+
+            score: 60
+        };
+    }
+
+    return {
+
+        state:
+            "LOW",
+
+        score: 30
+    };
+}export function calculateATR(
+
+    bars,
+
+    period = 14
+
+) {
+
+    const trs = [];
+
+    for (
+
+        let i = 1;
+
+        i < bars.length;
+
+        i++
+
+    ) {
+
+        const high =
+            bars[i].high;
+
+        const low =
+            bars[i].low;
+
+        const prevClose =
+            bars[i - 1].close;
+
+        const tr = Math.max(
+
+            high - low,
+
+            Math.abs(
+                high -
+                prevClose
+            ),
+
+            Math.abs(
+                low -
+                prevClose
+            )
+        );
+
+        trs.push(tr);
+    }
+
+    const recent =
+        trs.slice(
+            -period
+        );
+
+    return (
+
+        recent.reduce(
+            (a,b)=>a+b,
+            0
+        ) /
+        recent.length
+    );
+}
+
+export function buildATRTrade({
+
+    bars,
+
+    direction
+
+}) {
+
+    const atr =
+        calculateATR(
+            bars
+        );
+
+    const entry =
+        bars[
+            bars.length - 1
+        ].close;
+
+    let stopLoss;
+    let takeProfit;
+
+    if (
+        direction ===
+        "BUY"
+    ) {
+
+        stopLoss =
+            entry -
+            atr * 1.5;
+
+        takeProfit =
+            entry +
+            atr * 3;
+    }
+
+    else {
+
+        stopLoss =
+            entry +
+            atr * 1.5;
+
+        takeProfit =
+            entry -
+            atr * 3;
+    }
+
+    return {
+
+        entry,
+
+        stopLoss,
+
+        takeProfit,
+
+        atr,
+
+        rr: 2
+    };
+}export function portfolioRiskManager({
+
+    heat,
+
+    drawdown,
+
+    activePositions
+
+}) {
+
+    let status =
+        "SAFE";
+
+    let recommendation =
+        "NORMAL";
+
+    if (
+        heat > 5
+    ) {
+
+        status =
+            "WARNING";
+
+        recommendation =
+            "REDUCE_EXPOSURE";
+    }
+
+    if (
+        drawdown > 10
+    ) {
+
+        status =
+            "DANGER";
+
+        recommendation =
+            "CUT_RISK";
+    }
+
+    if (
+        activePositions > 10
+    ) {
+
+        recommendation =
+            "TOO_MANY_POSITIONS";
+    }
+
+    return {
+
+        status,
+
+        recommendation
+    };
+}import {
+    openTrade
+}
+from "./paperTradeManager.js";
+
+export function processSignal({
+
+    symbol,
+
+    decision,
+
+    confidence,
+
+    entry,
+
+    stopLoss,
+
+    takeProfit
+
+}) {
+
+    if (
+
+        decision !== "BUY"
+
+    ) {
+
+        return {
+
+            action:
+                "NO_TRADE"
+        };
+    }
+
+    if (
+
+        confidence < 70
+
+    ) {
+
+        return {
+
+            action:
+                "LOW_CONFIDENCE"
+        };
+    }
+
+    return openTrade({
+
+        symbol,
+
+        direction:
+            "BUY",
+
+        entry,
+
+        stopLoss,
+
+        takeProfit,
+
+        size: 1
+    });
+}import {
+    getTrades
+}
+from "./paperTradeManager.js";
+
+export function trackPositions(
+    prices
+) {
+
+    const trades =
+        getTrades();
+
+    return trades.map(
+        trade => {
+
+            const current =
+                prices[
+                    trade.symbol
+                ];
+
+            let pnl = 0;
+
+            if (
+                trade.direction ===
+                "BUY"
+            ) {
+
+                pnl =
+                    (
+                        (
+                            current -
+                            trade.entry
+                        ) /
+                        trade.entry
+                    ) * 100;
+            }
+
+            return {
+
+                ...trade,
+
+                currentPrice:
+                    current,
+
+                pnl:
+                    Number(
+                        pnl.toFixed(
+                            2
+                        )
+                    )
+            };
+        }
+    );
+}export function calculatePerformance(
+    positions
+) {
+
+    const winners =
+        positions.filter(
+            p => p.pnl > 0
+        );
+
+    const losers =
+        positions.filter(
+            p => p.pnl <= 0
+        );
+
+    const totalPnL =
+        positions.reduce(
+
+            (sum,p) =>
+                sum + p.pnl,
+
+            0
+        );
+
+    return {
+
+        positions:
+            positions.length,
+
+        winners:
+            winners.length,
+
+        losers:
+            losers.length,
+
+        totalPnL:
+            Number(
+                totalPnL.toFixed(
+                    2
+                )
+            )
+    };
+}import fs from "fs";
+
+const FILE =
+    "./data/trade_memory_v3.json";
+
+export function saveTrade(trade) {
+
+    let trades = [];
+
+    if (
+        fs.existsSync(FILE)
+    ) {
+
+        trades =
+            JSON.parse(
+                fs.readFileSync(
+                    FILE,
+                    "utf8"
+                )
+            );
+    }
+
+    trades.push(trade);
+
+    fs.writeFileSync(
+        FILE,
+        JSON.stringify(
+            trades,
+            null,
+            2
+        )
+    );
+}
+
+export function loadTrades() {
+
+    if (
+        !fs.existsSync(FILE)
+    ) {
+
+        return [];
+    }
+
+    return JSON.parse(
+        fs.readFileSync(
+            FILE,
+            "utf8"
+        )
+    );
+}export function generateReason({
+  trend = "NEUTRAL",
+  momentum = "WEAK",
+  volume = "NORMAL",
+  confidence = 50,
+  regime = "UNKNOWN",
+  decision = "WAIT"
+}) {
+  const reasons = [];
+
+  if (trend === "BULLISH") reasons.push("Bullish Trend");
+  if (trend === "BEARISH") reasons.push("Bearish Trend");
+
+  if (momentum === "STRONG") reasons.push("Strong Momentum");
+  if (volume === "HIGH") reasons.push("High Volume Confirmation");
+  if (confidence >= 70) reasons.push("High Confidence Setup");
+
+  if (decision === "WAIT" && reasons.length === 0) {
+    reasons.push("No clear trading edge");
+  }
+
+  if (regime === "VOLATILE") {
+    reasons.push("High volatility regime");
+  }
+
+  return reasons;
+}

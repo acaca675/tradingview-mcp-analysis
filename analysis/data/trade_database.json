@@ -1,0 +1,12 @@
+[
+  {
+    "symbol": "BTCUSD",
+    "pnl": 2.5,
+    "strategy": "EMA_TREND"
+  },
+  {
+    "symbol": "ETHUSD",
+    "pnl": -1.2,
+    "strategy": "BREAKOUT"
+  }
+]

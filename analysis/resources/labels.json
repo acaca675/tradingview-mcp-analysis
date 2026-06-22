@@ -1,0 +1,236 @@
+{
+  "success": true,
+  "study_count": 2,
+  "studies": [
+    {
+      "name": "Precision Sniper [WillyAlgoTrader]",
+      "total_labels": 262,
+      "showing": 50,
+      "labels": [
+        {
+          "text": "Long A+",
+          "price": 73548.49
+        },
+        {
+          "text": "Short A",
+          "price": 73334.15
+        },
+        {
+          "text": "Short A",
+          "price": 73712
+        },
+        {
+          "text": "Long A",
+          "price": 73501
+        },
+        {
+          "text": "Short A",
+          "price": 73389
+        },
+        {
+          "text": "Long A",
+          "price": 73516.87
+        },
+        {
+          "text": "Short B",
+          "price": 73818.78
+        },
+        {
+          "text": "Long A",
+          "price": 73814.83
+        },
+        {
+          "text": "Short B",
+          "price": 73967
+        },
+        {
+          "text": "Long B",
+          "price": 73585.43
+        },
+        {
+          "text": "Short A",
+          "price": 73544.41
+        },
+        {
+          "text": "Long A",
+          "price": 73704.02
+        },
+        {
+          "text": "Short A",
+          "price": 73517.99
+        },
+        {
+          "text": "Long B",
+          "price": 66680.02
+        },
+        {
+          "text": "Short A",
+          "price": 66763.93
+        },
+        {
+          "text": "Short A",
+          "price": 67153.11
+        },
+        {
+          "text": "Long A",
+          "price": 64257.76
+        },
+        {
+          "text": "Short A",
+          "price": 63772.39
+        },
+        {
+          "text": "Long A",
+          "price": 63502.15
+        },
+        {
+          "text": "Short A",
+          "price": 63508.91
+        },
+        {
+          "text": "Short A",
+          "price": 63476.84
+        },
+        {
+          "text": "Long A",
+          "price": 63629.28
+        },
+        {
+          "text": "Short A",
+          "price": 63343
+        },
+        {
+          "text": "Long A",
+          "price": 63205.81
+        },
+        {
+          "text": "Short B",
+          "price": 63501.31
+        },
+        {
+          "text": "Long A",
+          "price": 62848.82
+        },
+        {
+          "text": "Long A",
+          "price": 61179.4
+        },
+        {
+          "text": "Short A",
+          "price": 61079.96
+        },
+        {
+          "text": "Long A",
+          "price": 60964.63
+        },
+        {
+          "text": "Short A",
+          "price": 60717.45
+        },
+        {
+          "text": "Long A",
+          "price": 60932.86
+        },
+        {
+          "text": "Long A",
+          "price": 60805.05
+        },
+        {
+          "text": "Short A",
+          "price": 60745
+        },
+        {
+          "text": "Long A",
+          "price": 60654.87
+        },
+        {
+          "text": "Short A+",
+          "price": 61934.16
+        },
+        {
+          "text": "Long A",
+          "price": 62130
+        },
+        {
+          "text": "Short A",
+          "price": 62017.6
+        },
+        {
+          "text": "Short A",
+          "price": 62867.94
+        },
+        {
+          "text": "Long B",
+          "price": 62771.75
+        },
+        {
+          "text": "Short A",
+          "price": 63601.68
+        },
+        {
+          "text": "Long A",
+          "price": 63598.63
+        },
+        {
+          "text": "Short A",
+          "price": 63441.98
+        },
+        {
+          "text": "Long A+",
+          "price": 63191.82
+        },
+        {
+          "text": "Short A",
+          "price": 62944.92
+        },
+        {
+          "text": "TRAIL 62839",
+          "price": 62838.76
+        },
+        {
+          "text": "ENTRY 62839",
+          "price": 62838.76
+        },
+        {
+          "text": "SL 63152",
+          "price": 63152.27
+        },
+        {
+          "text": "TP1 ✓ 62525",
+          "price": 62525.25
+        },
+        {
+          "text": "TP2 62212",
+          "price": 62211.75
+        },
+        {
+          "text": "TP3 61898",
+          "price": 61898.24
+        }
+      ]
+    },
+    {
+      "name": "Alligator + Fractals + BDB & Squat Bars + Alerts on Divergent bars and signals based on Profitunity strategy by Bill Williams",
+      "total_labels": 8,
+      "showing": 4,
+      "labels": [
+        {
+          "text": "64191",
+          "price": 64191.09
+        },
+        {
+          "text": "62370",
+          "price": 62370
+        },
+        {
+          "text": "MAX AO",
+          "price": 63233.77
+        },
+        {
+          "text": "",
+          "price": 62647.42
+        }
+      ]
+    }
+  ]
+}

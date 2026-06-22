@@ -1,0 +1,1922 @@
+[
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 75883,
+    "exit": 76040,
+    "pnl": -0.21,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 75531,
+    "exit": 76452,
+    "pnl": -1.22,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 75745,
+    "exit": 76388,
+    "pnl": 0.85,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 75918,
+    "exit": 76310,
+    "pnl": 0.52,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 76103,
+    "exit": 77098,
+    "pnl": 1.31,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 76040,
+    "exit": 77111,
+    "pnl": -1.41,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 76452,
+    "exit": 77452,
+    "pnl": 1.31,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 76388,
+    "exit": 78453,
+    "pnl": -2.7,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 76310,
+    "exit": 78365,
+    "pnl": -2.69,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77098,
+    "exit": 78232,
+    "pnl": 1.47,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77111,
+    "exit": 78416,
+    "pnl": 1.69,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77452,
+    "exit": 78212,
+    "pnl": 0.98,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 78453,
+    "exit": 78138,
+    "pnl": -0.4,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 78365,
+    "exit": 78484,
+    "pnl": -0.15,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 78232,
+    "exit": 78466,
+    "pnl": -0.3,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 78416,
+    "exit": 78690,
+    "pnl": 0.35,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 78212,
+    "exit": 78204,
+    "pnl": 0.01,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 78138,
+    "exit": 78364,
+    "pnl": -0.29,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 78484,
+    "exit": 78653,
+    "pnl": 0.22,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 78466,
+    "exit": 78658,
+    "pnl": -0.24,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 78690,
+    "exit": 78767,
+    "pnl": 0.1,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 78204,
+    "exit": 78565,
+    "pnl": -0.46,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 78364,
+    "exit": 80315,
+    "pnl": 2.49,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 78653,
+    "exit": 79684,
+    "pnl": 1.31,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 78658,
+    "exit": 78784,
+    "pnl": 0.16,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 78767,
+    "exit": 80008,
+    "pnl": 1.58,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 78565,
+    "exit": 80039,
+    "pnl": -1.88,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 80315,
+    "exit": 79844,
+    "pnl": -0.59,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 79684,
+    "exit": 80882,
+    "pnl": -1.5,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 78784,
+    "exit": 80861,
+    "pnl": -2.64,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 80008,
+    "exit": 81004,
+    "pnl": 1.24,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 80039,
+    "exit": 81551,
+    "pnl": 1.89,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 79844,
+    "exit": 81598,
+    "pnl": -2.2,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 80882,
+    "exit": 80913,
+    "pnl": 0.04,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 80861,
+    "exit": 81566,
+    "pnl": -0.87,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 81004,
+    "exit": 81365,
+    "pnl": 0.45,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 81551,
+    "exit": 82515,
+    "pnl": 1.18,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 81598,
+    "exit": 81703,
+    "pnl": 0.13,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 80913,
+    "exit": 81466,
+    "pnl": -0.68,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 81566,
+    "exit": 81447,
+    "pnl": -0.15,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 81365,
+    "exit": 80842,
+    "pnl": 0.64,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 82515,
+    "exit": 81528,
+    "pnl": -1.2,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 81703,
+    "exit": 80859,
+    "pnl": 1.03,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 81466,
+    "exit": 79877,
+    "pnl": 1.95,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 81447,
+    "exit": 80094,
+    "pnl": 1.66,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 80842,
+    "exit": 80017,
+    "pnl": 1.02,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 81528,
+    "exit": 79568,
+    "pnl": -2.4,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 80859,
+    "exit": 79679,
+    "pnl": 1.46,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 79877,
+    "exit": 80236,
+    "pnl": -0.45,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 80094,
+    "exit": 80124,
+    "pnl": 0.04,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 80017,
+    "exit": 80149,
+    "pnl": -0.16,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 79568,
+    "exit": 80199,
+    "pnl": -0.79,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 79679,
+    "exit": 80391,
+    "pnl": 0.89,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 80236,
+    "exit": 80227,
+    "pnl": -0.01,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 80124,
+    "exit": 80339,
+    "pnl": -0.27,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 80149,
+    "exit": 80523,
+    "pnl": 0.47,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 80199,
+    "exit": 80929,
+    "pnl": 0.91,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 80391,
+    "exit": 80665,
+    "pnl": 0.34,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 80227,
+    "exit": 80768,
+    "pnl": -0.67,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 80339,
+    "exit": 80739,
+    "pnl": 0.5,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 80523,
+    "exit": 80841,
+    "pnl": 0.39,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 80929,
+    "exit": 81411,
+    "pnl": 0.6,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 80665,
+    "exit": 81416,
+    "pnl": -0.93,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 80768,
+    "exit": 82193,
+    "pnl": 1.76,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 80739,
+    "exit": 80718,
+    "pnl": 0.03,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 80841,
+    "exit": 80723,
+    "pnl": -0.15,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 81411,
+    "exit": 81179,
+    "pnl": -0.28,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 81416,
+    "exit": 81421,
+    "pnl": 0.01,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 82193,
+    "exit": 81944,
+    "pnl": -0.3,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 80718,
+    "exit": 81736,
+    "pnl": -1.26,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 80723,
+    "exit": 81024,
+    "pnl": 0.37,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 81179,
+    "exit": 80849,
+    "pnl": -0.41,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 81421,
+    "exit": 80759,
+    "pnl": -0.81,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 81944,
+    "exit": 80319,
+    "pnl": -1.98,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 81736,
+    "exit": 80813,
+    "pnl": 1.13,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 81024,
+    "exit": 80491,
+    "pnl": 0.66,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 80849,
+    "exit": 81240,
+    "pnl": -0.48,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 80759,
+    "exit": 81002,
+    "pnl": -0.3,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 80319,
+    "exit": 80499,
+    "pnl": -0.22,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 80813,
+    "exit": 78788,
+    "pnl": -2.51,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 80491,
+    "exit": 79614,
+    "pnl": 1.09,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 81240,
+    "exit": 79284,
+    "pnl": -2.41,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 81002,
+    "exit": 79013,
+    "pnl": 2.46,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 80499,
+    "exit": 79725,
+    "pnl": 0.96,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 78788,
+    "exit": 79229,
+    "pnl": -0.56,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 79614,
+    "exit": 81312,
+    "pnl": 2.13,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 79284,
+    "exit": 81443,
+    "pnl": -2.72,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 79013,
+    "exit": 81075,
+    "pnl": -2.61,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 79725,
+    "exit": 81068,
+    "pnl": 1.68,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 79229,
+    "exit": 80813,
+    "pnl": -2,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 81312,
+    "exit": 80619,
+    "pnl": -0.85,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 81443,
+    "exit": 79126,
+    "pnl": -2.84,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 81075,
+    "exit": 79102,
+    "pnl": 2.43,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 81068,
+    "exit": 79062,
+    "pnl": 2.47,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 80813,
+    "exit": 79056,
+    "pnl": 2.17,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 80619,
+    "exit": 78355,
+    "pnl": 2.81,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 79126,
+    "exit": 78063,
+    "pnl": 1.34,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 79102,
+    "exit": 78199,
+    "pnl": 1.14,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 79062,
+    "exit": 78233,
+    "pnl": 1.05,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 79056,
+    "exit": 78118,
+    "pnl": 1.19,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 78355,
+    "exit": 77996,
+    "pnl": 0.46,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 78063,
+    "exit": 78151,
+    "pnl": -0.11,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 78199,
+    "exit": 78395,
+    "pnl": 0.25,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 78233,
+    "exit": 78022,
+    "pnl": -0.27,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 78118,
+    "exit": 78387,
+    "pnl": -0.34,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 77996,
+    "exit": 77412,
+    "pnl": 0.75,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 78151,
+    "exit": 76887,
+    "pnl": -1.62,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 78395,
+    "exit": 77025,
+    "pnl": -1.75,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 78022,
+    "exit": 77246,
+    "pnl": 0.99,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 78387,
+    "exit": 76331,
+    "pnl": -2.62,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 77412,
+    "exit": 76846,
+    "pnl": 0.73,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 76887,
+    "exit": 76949,
+    "pnl": -0.08,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77025,
+    "exit": 76711,
+    "pnl": -0.41,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77246,
+    "exit": 77170,
+    "pnl": -0.1,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 76331,
+    "exit": 76669,
+    "pnl": -0.44,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 76846,
+    "exit": 76438,
+    "pnl": -0.53,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 76949,
+    "exit": 76741,
+    "pnl": -0.27,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 76711,
+    "exit": 76757,
+    "pnl": -0.06,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77170,
+    "exit": 76654,
+    "pnl": -0.67,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 76669,
+    "exit": 77190,
+    "pnl": -0.68,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 76438,
+    "exit": 77331.01,
+    "pnl": -1.17,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 76741,
+    "exit": 77377.99,
+    "pnl": 0.83,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 76757,
+    "exit": 77604.58,
+    "pnl": 1.1,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 76654,
+    "exit": 77470.5,
+    "pnl": -1.07,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77190,
+    "exit": 78008,
+    "pnl": 1.06,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77331.01,
+    "exit": 77812,
+    "pnl": 0.62,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77377.99,
+    "exit": 77116.98,
+    "pnl": -0.34,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77604.58,
+    "exit": 77181.01,
+    "pnl": -0.55,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 77470.5,
+    "exit": 77629,
+    "pnl": -0.2,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 78008,
+    "exit": 77554,
+    "pnl": -0.58,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 77812,
+    "exit": 77695,
+    "pnl": 0.15,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 77116.98,
+    "exit": 77320.01,
+    "pnl": -0.26,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77181.01,
+    "exit": 77342.72,
+    "pnl": 0.21,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77629,
+    "exit": 76713.02,
+    "pnl": -1.18,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 77554,
+    "exit": 75760,
+    "pnl": 2.31,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77695,
+    "exit": 75451.01,
+    "pnl": -2.89,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 77320.01,
+    "exit": 75546,
+    "pnl": 2.29,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77342.72,
+    "exit": 74522,
+    "pnl": -3.65,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 76713.02,
+    "exit": 74714.01,
+    "pnl": 2.61,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 75760,
+    "exit": 75429.99,
+    "pnl": 0.44,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 75451.01,
+    "exit": 75892,
+    "pnl": -0.58,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 75546,
+    "exit": 76655.99,
+    "pnl": 1.47,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 74522,
+    "exit": 76653,
+    "pnl": -2.86,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 74714.01,
+    "exit": 76708.07,
+    "pnl": 2.67,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 75429.99,
+    "exit": 77213.01,
+    "pnl": 2.36,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 75892,
+    "exit": 76279,
+    "pnl": 0.51,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 76655.99,
+    "exit": 76668,
+    "pnl": 0.02,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 76653,
+    "exit": 76974.88,
+    "pnl": -0.42,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 76708.07,
+    "exit": 76938.01,
+    "pnl": 0.3,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77213.01,
+    "exit": 77312.99,
+    "pnl": 0.13,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 76279,
+    "exit": 77281,
+    "pnl": -1.31,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 76668,
+    "exit": 77555.01,
+    "pnl": 1.16,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 76974.88,
+    "exit": 77391,
+    "pnl": 0.54,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 76938.01,
+    "exit": 77254.92,
+    "pnl": -0.41,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77312.99,
+    "exit": 76571.21,
+    "pnl": -0.96,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 77281,
+    "exit": 76633.99,
+    "pnl": 0.84,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77555.01,
+    "exit": 77109,
+    "pnl": -0.58,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 77391,
+    "exit": 76418.99,
+    "pnl": 1.26,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 77254.92,
+    "exit": 75914,
+    "pnl": 1.74,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 76571.21,
+    "exit": 75820.94,
+    "pnl": 0.98,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 76633.99,
+    "exit": 75546,
+    "pnl": -1.42,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 77109,
+    "exit": 75848.2,
+    "pnl": -1.64,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 76418.99,
+    "exit": 75644.58,
+    "pnl": 1.01,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 75914,
+    "exit": 75190.02,
+    "pnl": 0.95,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 75820.94,
+    "exit": 74918,
+    "pnl": 1.19,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 75546,
+    "exit": 74330.48,
+    "pnl": 1.61,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 75848.2,
+    "exit": 73126.41,
+    "pnl": -3.59,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 75644.58,
+    "exit": 73362.99,
+    "pnl": 3.02,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 75190.02,
+    "exit": 73381.97,
+    "pnl": 2.4,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 74918,
+    "exit": 72782.02,
+    "pnl": 2.85,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 74330.48,
+    "exit": 73301,
+    "pnl": 1.39,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 73126.41,
+    "exit": 73519.16,
+    "pnl": -0.54,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 73362.99,
+    "exit": 73192.68,
+    "pnl": -0.23,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 73381.97,
+    "exit": 73414.62,
+    "pnl": 0.04,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 72782.02,
+    "exit": 73374.75,
+    "pnl": -0.81,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 73301,
+    "exit": 73697,
+    "pnl": 0.54,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 73519.16,
+    "exit": 73408.12,
+    "pnl": -0.15,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 73192.68,
+    "exit": 73373.29,
+    "pnl": -0.25,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 73414.62,
+    "exit": 73425.11,
+    "pnl": 0.01,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 73374.75,
+    "exit": 73449.98,
+    "pnl": -0.1,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 73697,
+    "exit": 73499.16,
+    "pnl": -0.27,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 73408.12,
+    "exit": 73807.52,
+    "pnl": -0.54,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 73373.29,
+    "exit": 73905.99,
+    "pnl": -0.73,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 73425.11,
+    "exit": 73762.15,
+    "pnl": 0.46,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 73449.98,
+    "exit": 74047.01,
+    "pnl": 0.81,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 73499.16,
+    "exit": 73759.34,
+    "pnl": 0.35,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 73807.52,
+    "exit": 73846.56,
+    "pnl": 0.05,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 73905.99,
+    "exit": 73545.44,
+    "pnl": -0.49,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 73762.15,
+    "exit": 73458.96,
+    "pnl": 0.41,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 74047.01,
+    "exit": 73567.99,
+    "pnl": -0.65,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 73759.34,
+    "exit": 73666.48,
+    "pnl": 0.13,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 73846.56,
+    "exit": 72712.58,
+    "pnl": -1.54,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 73545.44,
+    "exit": 72381.24,
+    "pnl": 1.58,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 73458.96,
+    "exit": 71003.72,
+    "pnl": 3.34,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 73567.99,
+    "exit": 71510.42,
+    "pnl": -2.8,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 73666.48,
+    "exit": 71313.86,
+    "pnl": -3.19,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 72712.58,
+    "exit": 70848.98,
+    "pnl": 2.56,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 72381.24,
+    "exit": 70023,
+    "pnl": 3.26,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 71003.72,
+    "exit": 69352.45,
+    "pnl": 2.33,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 71510.42,
+    "exit": 67176.99,
+    "pnl": -6.06,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 71313.86,
+    "exit": 67207,
+    "pnl": 5.76,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 70848.98,
+    "exit": 66668.6,
+    "pnl": 5.9,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 70023,
+    "exit": 65761,
+    "pnl": 6.09,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 69352.45,
+    "exit": 67139.63,
+    "pnl": 3.19,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 67176.99,
+    "exit": 66980.38,
+    "pnl": 0.29,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 67207,
+    "exit": 65979.71,
+    "pnl": -1.83,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 66668.6,
+    "exit": 65371.67,
+    "pnl": 1.95,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 65761,
+    "exit": 64045.64,
+    "pnl": 2.61,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 67139.63,
+    "exit": 64291.37,
+    "pnl": -4.24,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 66980.38,
+    "exit": 63532.67,
+    "pnl": 5.15,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 65979.71,
+    "exit": 62479.4,
+    "pnl": 5.31,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 65371.67,
+    "exit": 63824.29,
+    "pnl": 2.37,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 64045.64,
+    "exit": 63546.64,
+    "pnl": 0.78,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 64291.37,
+    "exit": 63814.8,
+    "pnl": -0.74,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 63532.67,
+    "exit": 62658.93,
+    "pnl": 1.38,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 62479.4,
+    "exit": 63056.24,
+    "pnl": -0.92,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 63824.29,
+    "exit": 61905.2,
+    "pnl": -3.01,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 63546.64,
+    "exit": 60409.1,
+    "pnl": 4.94,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 63814.8,
+    "exit": 60282.01,
+    "pnl": -5.54,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 62658.93,
+    "exit": 61042.14,
+    "pnl": 2.58,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 63056.24,
+    "exit": 60668,
+    "pnl": -3.79,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 61905.2,
+    "exit": 60961.83,
+    "pnl": 1.52,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 60409.1,
+    "exit": 60777.96,
+    "pnl": -0.61,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 60282.01,
+    "exit": 60749.01,
+    "pnl": -0.77,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 61042.14,
+    "exit": 60572.96,
+    "pnl": -0.77,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 60668,
+    "exit": 60858.64,
+    "pnl": -0.31,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 60961.83,
+    "exit": 61676.39,
+    "pnl": 1.17,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 60777.96,
+    "exit": 62374.66,
+    "pnl": -2.63,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 60749.01,
+    "exit": 62589.68,
+    "pnl": -3.03,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 60572.96,
+    "exit": 62059.22,
+    "pnl": -2.45,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 60858.64,
+    "exit": 61299.04,
+    "pnl": 0.72,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 61676.39,
+    "exit": 63315.72,
+    "pnl": 2.66,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 62374.66,
+    "exit": 63086,
+    "pnl": 1.14,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 62589.68,
+    "exit": 63239.99,
+    "pnl": 1.04,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 62059.22,
+    "exit": 63440.41,
+    "pnl": -2.23,
+    "success": false
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 61299.04,
+    "exit": 63740.09,
+    "pnl": -3.98,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 63315.72,
+    "exit": 63352.59,
+    "pnl": 0.06,
+    "success": true
+  },
+  {
+    "strategy": "BREAKOUT",
+    "direction": "SELL",
+    "entry": 63086,
+    "exit": 63061.78,
+    "pnl": 0.04,
+    "success": true
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 63239.99,
+    "exit": 62847.71,
+    "pnl": -0.62,
+    "success": false
+  },
+  {
+    "strategy": "EMA_TREND",
+    "direction": "BUY",
+    "entry": 63440.41,
+    "exit": 63164.86,
+    "pnl": -0.43,
+    "success": false
+  }
+]

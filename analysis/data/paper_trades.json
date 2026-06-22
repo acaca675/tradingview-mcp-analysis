@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1781929279014,
+    "symbol": "BTCUSD",
+    "direction": "BUY",
+    "entry": 61810,
+    "stopLoss": 61150,
+    "takeProfit": 63300,
+    "size": 1,
+    "status": "OPEN",
+    "openTime": "2026-06-20T04:21:19.014Z"
+  }
+]
