@@ -1,73 +1,46 @@
-export function checkExit({
+export function checkExit(trade, currentPrice) {
 
-    position,
-
-    currentPrice,
-
-    confidence
-
-}) {
-
-    if (
-
-        confidence < 40
-
-    ) {
-
-        return {
-
-            exit: true,
-
-            reason:
-                "LOW_CONFIDENCE"
-        };
+    if (trade.status !== "OPEN") {
+        return null;
     }
 
-    if (
+    if (trade.direction === "BUY") {
 
-        position.direction ===
-        "BUY"
-
-    ) {
-
-        if (
-
-            currentPrice <=
-            position.stopLoss
-
-        ) {
+        if (currentPrice >= trade.takeProfit) {
 
             return {
-
-                exit: true,
-
-                reason:
-                    "STOP_LOSS"
+                reason: "TAKE_PROFIT",
+                exitPrice: currentPrice
             };
         }
 
-        if (
-
-            currentPrice >=
-            position.takeProfit
-
-        ) {
+        if (currentPrice <= trade.stopLoss) {
 
             return {
-
-                exit: true,
-
-                reason:
-                    "TAKE_PROFIT"
+                reason: "STOP_LOSS",
+                exitPrice: currentPrice
             };
         }
     }
 
-    return {
+    if (trade.direction === "SELL") {
 
-        exit: false,
+        if (currentPrice <= trade.takeProfit) {
 
-        reason:
-            "HOLD"
-    };
+            return {
+                reason: "TAKE_PROFIT",
+                exitPrice: currentPrice
+            };
+        }
+
+        if (currentPrice >= trade.stopLoss) {
+
+            return {
+                reason: "STOP_LOSS",
+                exitPrice: currentPrice
+            };
+        }
+    }
+
+    return null;
 }

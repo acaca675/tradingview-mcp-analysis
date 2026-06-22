@@ -10,6 +10,12 @@ import { runPaperTradingFramework } from "../paper/paperTradingFramework.js";
 import { updatePaperPositions } from "../paper/paperPositionTracker.js";
 import { calculatePaperPerformance } from "../paper/paperPerformanceTracker.js";
 
+import { checkExit }
+from "../execution/exitEngine.js";
+
+import { closeTrade }
+from "../execution/closeTradeEngine.js";
+
 const SYMBOLS = [
     "BTCUSD",
     "ETHUSD",
@@ -307,6 +313,47 @@ const positions =
     updatePaperPositions({
         latestPrices
     });
+    for (
+    const position
+    of positions
+) {
+
+    const exitSignal =
+        checkExit(
+
+            position,
+
+            latestPrices[
+                position.symbol
+            ]
+        );
+
+    if (
+        exitSignal
+    ) {
+
+        closeTrade({
+
+            tradeId:
+                position.id,
+
+            exitPrice:
+                exitSignal.exitPrice,
+
+            reason:
+                exitSignal.reason
+        });
+
+        console.log(
+
+            "\nTRADE CLOSED",
+
+            position.symbol,
+
+            exitSignal.reason
+        );
+    }
+}
 
 const performance =
     calculatePaperPerformance(

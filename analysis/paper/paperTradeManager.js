@@ -91,9 +91,29 @@ export function openTrade({
     return trade;
 }
 
-export function getTrades() {
+export function getTrades({
 
-    return loadTrades();
+    status = null
+
+} = {}) {
+
+    const trades =
+        loadTrades();
+
+    if (
+        !status
+    ) {
+
+        return trades;
+    }
+
+    return trades.filter(
+
+        trade =>
+
+            trade.status ===
+            status
+    );
 }
 export function hasOpenTrade(symbol) {
 

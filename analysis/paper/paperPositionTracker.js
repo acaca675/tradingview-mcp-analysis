@@ -3,12 +3,26 @@ import {
 }
 from "./paperTradeManager.js";
 
+import {
+    checkExit
+}
+from "../execution/exitEngine.js";
+
+import {
+    closeTrade
+}
+from "../execution/closeTradeEngine.js";
+
 export function trackPositions(
     prices
 ) {
 
     const trades =
-        getTrades();
+    getTrades({
+
+        status:
+            "OPEN"
+    });
 
     return trades.map(
         trade => {
@@ -33,6 +47,33 @@ export function trackPositions(
                         ) /
                         trade.entry
                     ) * 100;
+            }
+
+            /*
+            EXIT CHECK
+            */
+
+            const exitSignal =
+                checkExit(
+                    trade,
+                    current
+                );
+
+            if (
+                exitSignal
+            ) {
+
+                closeTrade({
+
+                    tradeId:
+                        trade.id,
+
+                    exitPrice:
+                        exitSignal.exitPrice,
+
+                    reason:
+                        exitSignal.reason
+                });
             }
 
             return {
