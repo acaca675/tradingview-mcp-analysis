@@ -1,0 +1,25 @@
+node_modules/
+screenshots/
+scripts/current.pine
+
+temp_*
+*.log
+
+discovery-log.json
+
+# backup
+analysis.zip
+analysis_backup/
+
+# datasets
+*_500.json
+test.json
+
+# mac
+.DS_Store
+
+# vscode
+.vscode/
+
+# temporary
+*.tmp
